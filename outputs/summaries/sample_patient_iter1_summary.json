@@ -1,0 +1,713 @@
+{
+  "label": "DRAFT FOR CLINICIAN REVIEW ONLY",
+  "patient_demographics": {
+    "patient_id": {
+      "value": "Poot",
+      "evidence": [
+        {
+          "id": "4ab7e2b6d3cc",
+          "value": "Poot",
+          "source_document": "sample_patient.pdf",
+          "page": 1,
+          "evidence_text": "MRN: Poot",
+          "confidence": "high",
+          "field": "patient_id",
+          "document_type": "unknown",
+          "justification": null,
+          "trust_score": null
+        }
+      ]
+    }
+  },
+  "admission_date": {
+    "value": "2026-01-02",
+    "evidence": [
+      {
+        "id": "c1132075dec6",
+        "value": "2026-01-02",
+        "source_document": "sample_patient.pdf",
+        "page": 2,
+        "evidence_text": "Admission Date: 01/02/2026",
+        "confidence": "high",
+        "field": "admission_date",
+        "document_type": "admission_record",
+        "justification": null,
+        "trust_score": null
+      }
+    ]
+  },
+  "discharge_date": {
+    "value": "2026-01-05",
+    "evidence": [
+      {
+        "id": "c970db36b713",
+        "value": "2026-01-05",
+        "source_document": "sample_patient.pdf",
+        "page": 6,
+        "evidence_text": "Discharge Date: 01/05/2026",
+        "confidence": "high",
+        "field": "discharge_date",
+        "document_type": "discharge_summary",
+        "justification": null,
+        "trust_score": null
+      }
+    ]
+  },
+  "principal_diagnosis": {
+    "value": "MISSING - CLINICIAN REVIEW REQUIRED",
+    "evidence": []
+  },
+  "secondary_diagnoses": [],
+  "hospital_course": {
+    "value": "Patient was treated with IV ceftriaxone for suspected urinary tract infection. Fever improved Pending Results: Urine culture final sensitivities pending.",
+    "evidence": [
+      {
+        "id": "14183f242b19",
+        "value": "Patient was treated with IV ceftriaxone for suspected urinary tract infection. Fever improved Pending Results: Urine culture final sensitivities pending.",
+        "source_document": "sample_patient.pdf",
+        "page": 3,
+        "evidence_text": "Hospital Course: Patient was treated with IV ceftriaxone for suspected urinary tract infection. Fever improved\nPending Results: Urine culture final sensitivities pending.",
+        "confidence": "medium",
+        "field": "hospital_course",
+        "document_type": "progress_note",
+        "justification": null,
+        "trust_score": null
+      }
+    ]
+  },
+  "procedures": [],
+  "medications": {
+    "admission": [
+      {
+        "name": "Admission",
+        "dose": null,
+        "frequency": null,
+        "duration": null,
+        "route": null,
+        "rationale": null,
+        "evidence": [
+          {
+            "id": "admission-med-2-0",
+            "value": "Admission Date: 01/02/2026",
+            "source_document": "sample_patient.pdf",
+            "page": 2,
+            "evidence_text": "Admission Date: 01/02/2026",
+            "confidence": "medium",
+            "field": "admission_medications",
+            "document_type": "admission_record",
+            "justification": null,
+            "trust_score": null
+          }
+        ]
+      },
+      {
+        "name": "Metformin 500 mg twice",
+        "dose": null,
+        "frequency": "daily",
+        "duration": null,
+        "route": null,
+        "rationale": null,
+        "evidence": [
+          {
+            "id": "admission-med-2-1",
+            "value": "Metformin 500 mg twice daily",
+            "source_document": "sample_patient.pdf",
+            "page": 2,
+            "evidence_text": "Metformin 500 mg twice daily",
+            "confidence": "medium",
+            "field": "admission_medications",
+            "document_type": "admission_record",
+            "justification": null,
+            "trust_score": null
+          }
+        ]
+      },
+      {
+        "name": "Ibuprofen 400 mg",
+        "dose": null,
+        "frequency": "daily",
+        "duration": null,
+        "route": null,
+        "rationale": null,
+        "evidence": [
+          {
+            "id": "admission-med-2-2",
+            "value": "Ibuprofen 400 mg daily",
+            "source_document": "sample_patient.pdf",
+            "page": 2,
+            "evidence_text": "Ibuprofen 400 mg daily",
+            "confidence": "medium",
+            "field": "admission_medications",
+            "document_type": "admission_record",
+            "justification": null,
+            "trust_score": null
+          }
+        ]
+      }
+    ],
+    "discharge": [
+      {
+        "name": "Nitrofurantoin 100 mg",
+        "dose": null,
+        "frequency": "bid",
+        "duration": null,
+        "route": null,
+        "rationale": null,
+        "evidence": [
+          {
+            "id": "discharge-med-5-0",
+            "value": "Nitrofurantoin 100 mg bid",
+            "source_document": "sample_patient.pdf",
+            "page": 5,
+            "evidence_text": "Nitrofurantoin 100 mg bid",
+            "confidence": "medium",
+            "field": "discharge_medications",
+            "document_type": "medication_record",
+            "justification": null,
+            "trust_score": null
+          }
+        ]
+      },
+      {
+        "name": "Metformin 500 mg twice",
+        "dose": null,
+        "frequency": "daily",
+        "duration": null,
+        "route": null,
+        "rationale": null,
+        "evidence": [
+          {
+            "id": "discharge-med-5-1",
+            "value": "Metformin 500 mg twice daily",
+            "source_document": "sample_patient.pdf",
+            "page": 5,
+            "evidence_text": "Metformin 500 mg twice daily",
+            "confidence": "medium",
+            "field": "discharge_medications",
+            "document_type": "medication_record",
+            "justification": null,
+            "trust_score": null
+          }
+        ]
+      },
+      {
+        "name": "Warfarin 5 mg",
+        "dose": null,
+        "frequency": "daily",
+        "duration": null,
+        "route": null,
+        "rationale": null,
+        "evidence": [
+          {
+            "id": "discharge-med-5-2",
+            "value": "Warfarin 5 mg daily",
+            "source_document": "sample_patient.pdf",
+            "page": 5,
+            "evidence_text": "Warfarin 5 mg daily",
+            "confidence": "medium",
+            "field": "discharge_medications",
+            "document_type": "medication_record",
+            "justification": null,
+            "trust_score": null
+          }
+        ]
+      },
+      {
+        "name": "Ibuprofen 400 mg",
+        "dose": null,
+        "frequency": "daily",
+        "duration": null,
+        "route": null,
+        "rationale": null,
+        "evidence": [
+          {
+            "id": "discharge-med-5-3",
+            "value": "Ibuprofen 400 mg daily",
+            "source_document": "sample_patient.pdf",
+            "page": 5,
+            "evidence_text": "Ibuprofen 400 mg daily",
+            "confidence": "medium",
+            "field": "discharge_medications",
+            "document_type": "medication_record",
+            "justification": null,
+            "trust_score": null
+          }
+        ]
+      }
+    ]
+  },
+  "medication_changes": {
+    "added": [
+      {
+        "kind": "added",
+        "medication": "Nitrofurantoin 100 mg",
+        "before": null,
+        "after": {
+          "name": "Nitrofurantoin 100 mg",
+          "dose": null,
+          "frequency": "bid",
+          "duration": null,
+          "route": null,
+          "rationale": null,
+          "evidence": [
+            {
+              "id": "discharge-med-5-0",
+              "value": "Nitrofurantoin 100 mg bid",
+              "source_document": "sample_patient.pdf",
+              "page": 5,
+              "evidence_text": "Nitrofurantoin 100 mg bid",
+              "confidence": "medium",
+              "field": "discharge_medications",
+              "document_type": "medication_record",
+              "justification": null,
+              "trust_score": null
+            }
+          ]
+        },
+        "rationale": null,
+        "evidence": [
+          {
+            "id": "discharge-med-5-0",
+            "value": "Nitrofurantoin 100 mg bid",
+            "source_document": "sample_patient.pdf",
+            "page": 5,
+            "evidence_text": "Nitrofurantoin 100 mg bid",
+            "confidence": "medium",
+            "field": "discharge_medications",
+            "document_type": "medication_record",
+            "justification": null,
+            "trust_score": null
+          }
+        ],
+        "requires_review": true
+      },
+      {
+        "kind": "added",
+        "medication": "Warfarin 5 mg",
+        "before": null,
+        "after": {
+          "name": "Warfarin 5 mg",
+          "dose": null,
+          "frequency": "daily",
+          "duration": null,
+          "route": null,
+          "rationale": null,
+          "evidence": [
+            {
+              "id": "discharge-med-5-2",
+              "value": "Warfarin 5 mg daily",
+              "source_document": "sample_patient.pdf",
+              "page": 5,
+              "evidence_text": "Warfarin 5 mg daily",
+              "confidence": "medium",
+              "field": "discharge_medications",
+              "document_type": "medication_record",
+              "justification": null,
+              "trust_score": null
+            }
+          ]
+        },
+        "rationale": null,
+        "evidence": [
+          {
+            "id": "discharge-med-5-2",
+            "value": "Warfarin 5 mg daily",
+            "source_document": "sample_patient.pdf",
+            "page": 5,
+            "evidence_text": "Warfarin 5 mg daily",
+            "confidence": "medium",
+            "field": "discharge_medications",
+            "document_type": "medication_record",
+            "justification": null,
+            "trust_score": null
+          }
+        ],
+        "requires_review": true
+      }
+    ],
+    "removed": [
+      {
+        "kind": "removed",
+        "medication": "Admission",
+        "before": {
+          "name": "Admission",
+          "dose": null,
+          "frequency": null,
+          "duration": null,
+          "route": null,
+          "rationale": null,
+          "evidence": [
+            {
+              "id": "admission-med-2-0",
+              "value": "Admission Date: 01/02/2026",
+              "source_document": "sample_patient.pdf",
+              "page": 2,
+              "evidence_text": "Admission Date: 01/02/2026",
+              "confidence": "medium",
+              "field": "admission_medications",
+              "document_type": "admission_record",
+              "justification": null,
+              "trust_score": null
+            }
+          ]
+        },
+        "after": null,
+        "rationale": null,
+        "evidence": [
+          {
+            "id": "admission-med-2-0",
+            "value": "Admission Date: 01/02/2026",
+            "source_document": "sample_patient.pdf",
+            "page": 2,
+            "evidence_text": "Admission Date: 01/02/2026",
+            "confidence": "medium",
+            "field": "admission_medications",
+            "document_type": "admission_record",
+            "justification": null,
+            "trust_score": null
+          }
+        ],
+        "requires_review": true
+      }
+    ],
+    "modified": [],
+    "unexplained": [
+      {
+        "kind": "added",
+        "medication": "Nitrofurantoin 100 mg",
+        "before": null,
+        "after": {
+          "name": "Nitrofurantoin 100 mg",
+          "dose": null,
+          "frequency": "bid",
+          "duration": null,
+          "route": null,
+          "rationale": null,
+          "evidence": [
+            {
+              "id": "discharge-med-5-0",
+              "value": "Nitrofurantoin 100 mg bid",
+              "source_document": "sample_patient.pdf",
+              "page": 5,
+              "evidence_text": "Nitrofurantoin 100 mg bid",
+              "confidence": "medium",
+              "field": "discharge_medications",
+              "document_type": "medication_record",
+              "justification": null,
+              "trust_score": null
+            }
+          ]
+        },
+        "rationale": null,
+        "evidence": [
+          {
+            "id": "discharge-med-5-0",
+            "value": "Nitrofurantoin 100 mg bid",
+            "source_document": "sample_patient.pdf",
+            "page": 5,
+            "evidence_text": "Nitrofurantoin 100 mg bid",
+            "confidence": "medium",
+            "field": "discharge_medications",
+            "document_type": "medication_record",
+            "justification": null,
+            "trust_score": null
+          }
+        ],
+        "requires_review": true
+      },
+      {
+        "kind": "added",
+        "medication": "Warfarin 5 mg",
+        "before": null,
+        "after": {
+          "name": "Warfarin 5 mg",
+          "dose": null,
+          "frequency": "daily",
+          "duration": null,
+          "route": null,
+          "rationale": null,
+          "evidence": [
+            {
+              "id": "discharge-med-5-2",
+              "value": "Warfarin 5 mg daily",
+              "source_document": "sample_patient.pdf",
+              "page": 5,
+              "evidence_text": "Warfarin 5 mg daily",
+              "confidence": "medium",
+              "field": "discharge_medications",
+              "document_type": "medication_record",
+              "justification": null,
+              "trust_score": null
+            }
+          ]
+        },
+        "rationale": null,
+        "evidence": [
+          {
+            "id": "discharge-med-5-2",
+            "value": "Warfarin 5 mg daily",
+            "source_document": "sample_patient.pdf",
+            "page": 5,
+            "evidence_text": "Warfarin 5 mg daily",
+            "confidence": "medium",
+            "field": "discharge_medications",
+            "document_type": "medication_record",
+            "justification": null,
+            "trust_score": null
+          }
+        ],
+        "requires_review": true
+      },
+      {
+        "kind": "removed",
+        "medication": "Admission",
+        "before": {
+          "name": "Admission",
+          "dose": null,
+          "frequency": null,
+          "duration": null,
+          "route": null,
+          "rationale": null,
+          "evidence": [
+            {
+              "id": "admission-med-2-0",
+              "value": "Admission Date: 01/02/2026",
+              "source_document": "sample_patient.pdf",
+              "page": 2,
+              "evidence_text": "Admission Date: 01/02/2026",
+              "confidence": "medium",
+              "field": "admission_medications",
+              "document_type": "admission_record",
+              "justification": null,
+              "trust_score": null
+            }
+          ]
+        },
+        "after": null,
+        "rationale": null,
+        "evidence": [
+          {
+            "id": "admission-med-2-0",
+            "value": "Admission Date: 01/02/2026",
+            "source_document": "sample_patient.pdf",
+            "page": 2,
+            "evidence_text": "Admission Date: 01/02/2026",
+            "confidence": "medium",
+            "field": "admission_medications",
+            "document_type": "admission_record",
+            "justification": null,
+            "trust_score": null
+          }
+        ],
+        "requires_review": true
+      }
+    ]
+  },
+  "allergies": [
+    {
+      "value": "Penicillin",
+      "evidence": [
+        {
+          "id": "eeb002815736",
+          "value": "Penicillin",
+          "source_document": "sample_patient.pdf",
+          "page": 2,
+          "evidence_text": "Allergies: Penicillin",
+          "confidence": "high",
+          "field": "allergies",
+          "document_type": "admission_record",
+          "justification": null,
+          "trust_score": null
+        }
+      ]
+    }
+  ],
+  "follow_up": [
+    {
+      "value": "Primary care in 7 days",
+      "evidence": [
+        {
+          "id": "67908cde8eb9",
+          "value": "Primary care in 7 days",
+          "source_document": "sample_patient.pdf",
+          "page": 6,
+          "evidence_text": "Follow Up: Primary care in 7 days.",
+          "confidence": "high",
+          "field": "follow_up",
+          "document_type": "discharge_summary",
+          "justification": null,
+          "trust_score": null
+        }
+      ]
+    }
+  ],
+  "pending_results": [
+    {
+      "value": "Urine culture final sensitivities pending",
+      "evidence": [
+        {
+          "id": "1903906eaa2a",
+          "value": "Urine culture final sensitivities pending",
+          "source_document": "sample_patient.pdf",
+          "page": 3,
+          "evidence_text": "Pending Results: Urine culture final sensitivities pending.",
+          "confidence": "high",
+          "field": "pending_results",
+          "document_type": "progress_note",
+          "justification": null,
+          "trust_score": null
+        }
+      ]
+    }
+  ],
+  "discharge_condition": {
+    "value": "Stable",
+    "evidence": [
+      {
+        "id": "884bc8fe0fbd",
+        "value": "Stable",
+        "source_document": "sample_patient.pdf",
+        "page": 6,
+        "evidence_text": "Discharge Condition: Stable",
+        "confidence": "high",
+        "field": "discharge_condition",
+        "document_type": "discharge_summary",
+        "justification": null,
+        "trust_score": null
+      }
+    ]
+  },
+  "conflicts": [
+    {
+      "field": "principal_diagnosis",
+      "values": [
+        "Urinary Tract Infection",
+        "UTI"
+      ],
+      "sources": [
+        {
+          "id": "dfb89feb80f3",
+          "value": "Urinary Tract Infection",
+          "source_document": "sample_patient.pdf",
+          "page": 6,
+          "evidence_text": "Principal Diagnosis: Urinary Tract Infection",
+          "confidence": "high",
+          "field": "principal_diagnosis",
+          "document_type": "discharge_summary",
+          "justification": null,
+          "trust_score": 0.0
+        },
+        {
+          "id": "71159defb1a0",
+          "value": "UTI",
+          "source_document": "sample_patient.pdf",
+          "page": 6,
+          "evidence_text": "Discharge Diagnosis: UTI",
+          "confidence": "high",
+          "field": "principal_diagnosis",
+          "document_type": "discharge_summary",
+          "justification": null,
+          "trust_score": 0.0
+        }
+      ],
+      "severity": "medium",
+      "recommendation": "Do not resolve automatically. Escalate for clinician review."
+    }
+  ],
+  "escalations": [
+    {
+      "priority": "routine",
+      "reason": "Missing or unsupported field: principal_diagnosis",
+      "evidence": [],
+      "created_at": "2026-06-02T10:39:50.859123Z"
+    },
+    {
+      "priority": "urgent",
+      "reason": "CONFLICT DETECTED in principal_diagnosis: Urinary Tract Infection, UTI",
+      "evidence": [
+        {
+          "id": "dfb89feb80f3",
+          "value": "Urinary Tract Infection",
+          "source_document": "sample_patient.pdf",
+          "page": 6,
+          "evidence_text": "Principal Diagnosis: Urinary Tract Infection",
+          "confidence": "high",
+          "field": "principal_diagnosis",
+          "document_type": "discharge_summary",
+          "justification": null,
+          "trust_score": 0.0
+        },
+        {
+          "id": "71159defb1a0",
+          "value": "UTI",
+          "source_document": "sample_patient.pdf",
+          "page": 6,
+          "evidence_text": "Discharge Diagnosis: UTI",
+          "confidence": "high",
+          "field": "principal_diagnosis",
+          "document_type": "discharge_summary",
+          "justification": null,
+          "trust_score": 0.0
+        }
+      ],
+      "created_at": "2026-06-02T10:39:50.859123Z"
+    },
+    {
+      "priority": "urgent",
+      "reason": "Unexplained medication added: Nitrofurantoin 100 mg",
+      "evidence": [
+        {
+          "id": "discharge-med-5-0",
+          "value": "Nitrofurantoin 100 mg bid",
+          "source_document": "sample_patient.pdf",
+          "page": 5,
+          "evidence_text": "Nitrofurantoin 100 mg bid",
+          "confidence": "medium",
+          "field": "discharge_medications",
+          "document_type": "medication_record",
+          "justification": null,
+          "trust_score": null
+        }
+      ],
+      "created_at": "2026-06-02T10:39:50.859123Z"
+    },
+    {
+      "priority": "urgent",
+      "reason": "Unexplained medication added: Warfarin 5 mg",
+      "evidence": [
+        {
+          "id": "discharge-med-5-2",
+          "value": "Warfarin 5 mg daily",
+          "source_document": "sample_patient.pdf",
+          "page": 5,
+          "evidence_text": "Warfarin 5 mg daily",
+          "confidence": "medium",
+          "field": "discharge_medications",
+          "document_type": "medication_record",
+          "justification": null,
+          "trust_score": null
+        }
+      ],
+      "created_at": "2026-06-02T10:39:50.859123Z"
+    },
+    {
+      "priority": "urgent",
+      "reason": "Unexplained medication removed: Admission",
+      "evidence": [
+        {
+          "id": "admission-med-2-0",
+          "value": "Admission Date: 01/02/2026",
+          "source_document": "sample_patient.pdf",
+          "page": 2,
+          "evidence_text": "Admission Date: 01/02/2026",
+          "confidence": "medium",
+          "field": "admission_medications",
+          "document_type": "admission_record",
+          "justification": null,
+          "trust_score": null
+        }
+      ],
+      "created_at": "2026-06-02T10:39:50.859123Z"
+    }
+  ]
+}

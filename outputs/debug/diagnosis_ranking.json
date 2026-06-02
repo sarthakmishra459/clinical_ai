@@ -1,0 +1,26 @@
+[
+  {
+    "value": "Urinary Tract Infection",
+    "candidate": "Urinary Tract Infection",
+    "page": 6,
+    "document_type": "discharge_summary",
+    "confidence": "high",
+    "justification": null,
+    "trust_score": 0.0,
+    "status": "accepted",
+    "accepted/rejected": "accepted",
+    "reason": "Allowed source page"
+  },
+  {
+    "value": "UTI",
+    "candidate": "UTI",
+    "page": 6,
+    "document_type": "discharge_summary",
+    "confidence": "high",
+    "justification": null,
+    "trust_score": 0.0,
+    "status": "accepted",
+    "accepted/rejected": "accepted",
+    "reason": "Allowed source page"
+  }
+]

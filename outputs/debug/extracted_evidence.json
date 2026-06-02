@@ -1,0 +1,209 @@
+[
+  {
+    "id": "6be6aa451978",
+    "field": "patient_id",
+    "value": "P001",
+    "page": 1,
+    "confidence": "high",
+    "evidence_text": "MRN: P001",
+    "document_type": "unknown"
+  },
+  {
+    "id": "4ab7e2b6d3cc",
+    "field": "patient_id",
+    "value": "Poot",
+    "page": 1,
+    "confidence": "high",
+    "evidence_text": "MRN: Poot",
+    "document_type": "unknown"
+  },
+  {
+    "id": "c1132075dec6",
+    "field": "admission_date",
+    "value": "2026-01-02",
+    "page": 2,
+    "confidence": "high",
+    "evidence_text": "Admission Date: 01/02/2026",
+    "document_type": "admission_record"
+  },
+  {
+    "id": "eeb002815736",
+    "field": "allergies",
+    "value": "Penicillin",
+    "page": 2,
+    "confidence": "high",
+    "evidence_text": "Allergies: Penicillin",
+    "document_type": "admission_record"
+  },
+  {
+    "id": "1903906eaa2a",
+    "field": "pending_results",
+    "value": "Urine culture final sensitivities pending",
+    "page": 3,
+    "confidence": "high",
+    "evidence_text": "Pending Results: Urine culture final sensitivities pending.",
+    "document_type": "progress_note"
+  },
+  {
+    "id": "14183f242b19",
+    "field": "hospital_course",
+    "value": "Patient was treated with IV ceftriaxone for suspected urinary tract infection. Fever improved Pending Results: Urine culture final sensitivities pending.",
+    "page": 3,
+    "confidence": "medium",
+    "evidence_text": "Hospital Course: Patient was treated with IV ceftriaxone for suspected urinary tract infection. Fever improved\nPending Results: Urine culture final sensitivities pending.",
+    "document_type": "progress_note"
+  },
+  {
+    "id": "c970db36b713",
+    "field": "discharge_date",
+    "value": "2026-01-05",
+    "page": 6,
+    "confidence": "high",
+    "evidence_text": "Discharge Date: 01/05/2026",
+    "document_type": "discharge_summary"
+  },
+  {
+    "id": "dfb89feb80f3",
+    "field": "principal_diagnosis",
+    "value": "Urinary Tract Infection",
+    "page": 6,
+    "confidence": "high",
+    "evidence_text": "Principal Diagnosis: Urinary Tract Infection",
+    "document_type": "discharge_summary"
+  },
+  {
+    "id": "71159defb1a0",
+    "field": "principal_diagnosis",
+    "value": "UTI",
+    "page": 6,
+    "confidence": "high",
+    "evidence_text": "Discharge Diagnosis: UTI",
+    "document_type": "discharge_summary"
+  },
+  {
+    "id": "884bc8fe0fbd",
+    "field": "discharge_condition",
+    "value": "Stable",
+    "page": 6,
+    "confidence": "high",
+    "evidence_text": "Discharge Condition: Stable",
+    "document_type": "discharge_summary"
+  },
+  {
+    "id": "67908cde8eb9",
+    "field": "follow_up",
+    "value": "Primary care in 7 days",
+    "page": 6,
+    "confidence": "high",
+    "evidence_text": "Follow Up: Primary care in 7 days.",
+    "document_type": "discharge_summary"
+  },
+  {
+    "id": "admission-med-2-0",
+    "field": "admission_medications",
+    "value": "Admission Date: 01/02/2026",
+    "page": 2,
+    "confidence": "medium",
+    "evidence_text": "Admission Date: 01/02/2026",
+    "document_type": "admission_record"
+  },
+  {
+    "id": "admission-med-2-1",
+    "field": "admission_medications",
+    "value": "Metformin 500 mg twice daily",
+    "page": 2,
+    "confidence": "medium",
+    "evidence_text": "Metformin 500 mg twice daily",
+    "document_type": "admission_record"
+  },
+  {
+    "id": "admission-med-2-2",
+    "field": "admission_medications",
+    "value": "Ibuprofen 400 mg daily",
+    "page": 2,
+    "confidence": "medium",
+    "evidence_text": "Ibuprofen 400 mg daily",
+    "document_type": "admission_record"
+  },
+  {
+    "id": "discharge-med-5-0",
+    "field": "discharge_medications",
+    "value": "Nitrofurantoin 100 mg bid",
+    "page": 5,
+    "confidence": "medium",
+    "evidence_text": "Nitrofurantoin 100 mg bid",
+    "document_type": "medication_record"
+  },
+  {
+    "id": "discharge-med-5-1",
+    "field": "discharge_medications",
+    "value": "Metformin 500 mg twice daily",
+    "page": 5,
+    "confidence": "medium",
+    "evidence_text": "Metformin 500 mg twice daily",
+    "document_type": "medication_record"
+  },
+  {
+    "id": "discharge-med-5-2",
+    "field": "discharge_medications",
+    "value": "Warfarin 5 mg daily",
+    "page": 5,
+    "confidence": "medium",
+    "evidence_text": "Warfarin 5 mg daily",
+    "document_type": "medication_record"
+  },
+  {
+    "id": "discharge-med-5-3",
+    "field": "discharge_medications",
+    "value": "Ibuprofen 400 mg daily",
+    "page": 5,
+    "confidence": "medium",
+    "evidence_text": "Ibuprofen 400 mg daily",
+    "document_type": "medication_record"
+  },
+  {
+    "id": "edddfde1d0da",
+    "field": "document_chunk",
+    "value": "Discharge Summary Discharge Date: 01/05/2026 Principal Diagnosis: Urinary Tract Infection Discharge Diagnosis: UTI Follo",
+    "page": 6,
+    "confidence": "medium",
+    "evidence_text": "Discharge Summary Discharge Date: 01/05/2026 Principal Diagnosis: Urinary Tract Infection Discharge Diagnosis: UTI Follow Up: Primary care in 7 days. Discharge Condition: Stable",
+    "document_type": "discharge_summary"
+  },
+  {
+    "id": "2db406178051",
+    "field": "document_chunk",
+    "value": "Medication Record Discharge Medications: Nitrofurantoin 100 mg bid Metformin 500 mg twice daily Warfarin 5 mg daily Ibup",
+    "page": 5,
+    "confidence": "medium",
+    "evidence_text": "Medication Record Discharge Medications: Nitrofurantoin 100 mg bid Metformin 500 mg twice daily Warfarin 5 mg daily Ibuprofen 400 mg daily",
+    "document_type": "medication_record"
+  },
+  {
+    "id": "45189c282464",
+    "field": "document_chunk",
+    "value": "Lab Results Urinalysis positive leukocyte esterase and nitrites. Urine culture preliminary gram negative rods.",
+    "page": 4,
+    "confidence": "medium",
+    "evidence_text": "Lab Results Urinalysis positive leukocyte esterase and nitrites. Urine culture preliminary gram negative rods.",
+    "document_type": "lab_report"
+  },
+  {
+    "id": "07b7aeabf0dc",
+    "field": "document_chunk",
+    "value": "Progress Note Hospital Course: Patient was treated with IV ceftriaxone for suspected urinary tract infection. Fever impr",
+    "page": 3,
+    "confidence": "medium",
+    "evidence_text": "Progress Note Hospital Course: Patient was treated with IV ceftriaxone for suspected urinary tract infection. Fever improved Pending Results: Urine culture final sensitivities pending.",
+    "document_type": "progress_note"
+  },
+  {
+    "id": "ffd0336c9130",
+    "field": "document_chunk",
+    "value": "Admission Note Admission Date: 01/02/2026 Chief Complaint: dysuria and fever. Home Medications: Metformin 500 mg twice d",
+    "page": 2,
+    "confidence": "medium",
+    "evidence_text": "Admission Note Admission Date: 01/02/2026 Chief Complaint: dysuria and fever. Home Medications: Metformin 500 mg twice daily Ibuprofen 400 mg daily Allergies: Penicillin",
+    "document_type": "admission_record"
+  }
+]

@@ -1,0 +1,4 @@
+patient,iteration,reward,edit_distance,section_accuracy,conflict_accuracy,evidence_coverage,completeness
+sample_patient,1,1.0,0.0,1.0,1.0,0.18604651162790697,0.8571428571428571
+sample_patient,2,1.0,0.0,1.0,1.0,0.18604651162790697,0.8571428571428571
+sample_patient,3,1.0,0.0,1.0,1.0,0.18604651162790697,0.8571428571428571

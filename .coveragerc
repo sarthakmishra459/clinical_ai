@@ -1,0 +1,9 @@
+[run]
+omit =
+    app/ui/streamlit_app.py
+    */app/ui/streamlit_app.py
+
+[report]
+omit =
+    app/ui/streamlit_app.py
+    */app/ui/streamlit_app.py

@@ -1,0 +1,22 @@
+{
+  "evidence_count_by_field": {
+    "patient_id": 2,
+    "admission_date": 1,
+    "allergies": 1,
+    "pending_results": 1,
+    "hospital_course": 1,
+    "discharge_date": 1,
+    "principal_diagnosis": 2,
+    "discharge_condition": 1,
+    "follow_up": 1,
+    "admission_medications": 3,
+    "discharge_medications": 4,
+    "document_chunk": 5
+  },
+  "extraction_failures": {
+    "missing_fields": [],
+    "low_confidence_fields": [],
+    "warnings": [],
+    "tool_failures": []
+  }
+}

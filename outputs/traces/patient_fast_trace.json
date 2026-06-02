@@ -1,0 +1,5453 @@
+[
+  {
+    "step": 1,
+    "goal": "Ingest and classify PDF pages",
+    "reasoning": "No page evidence has been extracted yet.",
+    "selected_tool": "extract_pdf",
+    "input": {
+      "action": "extract_pdf",
+      "goal": "Ingest and classify PDF pages",
+      "reasoning": "No page evidence has been extracted yet.",
+      "query": null
+    },
+    "output": [
+      {
+        "page_number": 1,
+        "document_name": "patient.pdf",
+        "text": "",
+        "extraction_method": "ocr_skipped",
+        "confidence": 0.0,
+        "document_type": "Unknown"
+      },
+      {
+        "page_number": 2,
+        "document_name": "patient.pdf",
+        "text": "",
+        "extraction_method": "ocr_skipped",
+        "confidence": 0.0,
+        "document_type": "Unknown"
+      },
+      {
+        "page_number": 3,
+        "document_name": "patient.pdf",
+        "text": "",
+        "extraction_method": "ocr_skipped",
+        "confidence": 0.0,
+        "document_type": "Unknown"
+      },
+      {
+        "page_number": 4,
+        "document_name": "patient.pdf",
+        "text": "",
+        "extraction_method": "ocr_skipped",
+        "confidence": 0.0,
+        "document_type": "Unknown"
+      },
+      {
+        "page_number": 5,
+        "document_name": "patient.pdf",
+        "text": "",
+        "extraction_method": "ocr_skipped",
+        "confidence": 0.0,
+        "document_type": "Unknown"
+      },
+      {
+        "page_number": 6,
+        "document_name": "patient.pdf",
+        "text": "",
+        "extraction_method": "ocr_skipped",
+        "confidence": 0.0,
+        "document_type": "Unknown"
+      },
+      {
+        "page_number": 7,
+        "document_name": "patient.pdf",
+        "text": "",
+        "extraction_method": "ocr_skipped",
+        "confidence": 0.0,
+        "document_type": "Unknown"
+      },
+      {
+        "page_number": 8,
+        "document_name": "patient.pdf",
+        "text": "",
+        "extraction_method": "ocr_skipped",
+        "confidence": 0.0,
+        "document_type": "Unknown"
+      },
+      {
+        "page_number": 9,
+        "document_name": "patient.pdf",
+        "text": "",
+        "extraction_method": "ocr_skipped",
+        "confidence": 0.0,
+        "document_type": "Unknown"
+      },
+      {
+        "page_number": 10,
+        "document_name": "patient.pdf",
+        "text": "",
+        "extraction_method": "ocr_skipped",
+        "confidence": 0.0,
+        "document_type": "Unknown"
+      }
+    ],
+    "decision": "replan",
+    "duration": 0.6361321000149474,
+    "success": true
+  },
+  {
+    "step": 2,
+    "goal": "Extract evidence-backed clinical facts",
+    "reasoning": "Pages exist but patient facts are missing.",
+    "selected_tool": "extract_facts",
+    "input": {
+      "action": "extract_facts",
+      "goal": "Extract evidence-backed clinical facts",
+      "reasoning": "Pages exist but patient facts are missing.",
+      "query": null
+    },
+    "output": {
+      "patient_id": "patient_fast",
+      "input_pdf": "patient.pdf",
+      "document_name": "patient.pdf",
+      "pages": [
+        {
+          "page_number": 1,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 2,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 3,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 4,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 5,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 6,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 7,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 8,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 9,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 10,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 11,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 12,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 13,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 14,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 15,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 16,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 17,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 18,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 19,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 20,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 21,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 22,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 23,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 24,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 25,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 26,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 27,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 28,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 29,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 30,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 31,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 32,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 33,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 34,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 35,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 36,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 37,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 38,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 39,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 40,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 41,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 42,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 43,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 44,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 45,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 46,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 47,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 48,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 49,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 50,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 51,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 52,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 53,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 54,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 55,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 56,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 57,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 58,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 59,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 60,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 61,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 62,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 63,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 64,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 65,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 66,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 67,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 68,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 69,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 70,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 71,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        }
+      ],
+      "demographics": {},
+      "admission_date": null,
+      "discharge_date": null,
+      "principal_diagnosis": null,
+      "secondary_diagnoses": [],
+      "hospital_course": null,
+      "procedures": [],
+      "allergies": [],
+      "admission_medications": [],
+      "discharge_medications": [],
+      "medication_reconciliation": {
+        "added": [],
+        "removed": [],
+        "modified": [],
+        "unexplained": []
+      },
+      "follow_up": [],
+      "pending_results": [],
+      "discharge_condition": null,
+      "conflicts": [],
+      "escalations": [],
+      "evidence_store": [],
+      "trace": [
+        {
+          "step": 1,
+          "goal": "Ingest and classify PDF pages",
+          "reasoning": "No page evidence has been extracted yet.",
+          "selected_tool": "extract_pdf",
+          "input": {
+            "action": "extract_pdf",
+            "goal": "Ingest and classify PDF pages",
+            "reasoning": "No page evidence has been extracted yet.",
+            "query": null
+          },
+          "output": [
+            {
+              "page_number": 1,
+              "document_name": "patient.pdf",
+              "text": "",
+              "extraction_method": "ocr_skipped",
+              "confidence": 0.0,
+              "document_type": "Unknown"
+            },
+            {
+              "page_number": 2,
+              "document_name": "patient.pdf",
+              "text": "",
+              "extraction_method": "ocr_skipped",
+              "confidence": 0.0,
+              "document_type": "Unknown"
+            },
+            {
+              "page_number": 3,
+              "document_name": "patient.pdf",
+              "text": "",
+              "extraction_method": "ocr_skipped",
+              "confidence": 0.0,
+              "document_type": "Unknown"
+            },
+            {
+              "page_number": 4,
+              "document_name": "patient.pdf",
+              "text": "",
+              "extraction_method": "ocr_skipped",
+              "confidence": 0.0,
+              "document_type": "Unknown"
+            },
+            {
+              "page_number": 5,
+              "document_name": "patient.pdf",
+              "text": "",
+              "extraction_method": "ocr_skipped",
+              "confidence": 0.0,
+              "document_type": "Unknown"
+            },
+            {
+              "page_number": 6,
+              "document_name": "patient.pdf",
+              "text": "",
+              "extraction_method": "ocr_skipped",
+              "confidence": 0.0,
+              "document_type": "Unknown"
+            },
+            {
+              "page_number": 7,
+              "document_name": "patient.pdf",
+              "text": "",
+              "extraction_method": "ocr_skipped",
+              "confidence": 0.0,
+              "document_type": "Unknown"
+            },
+            {
+              "page_number": 8,
+              "document_name": "patient.pdf",
+              "text": "",
+              "extraction_method": "ocr_skipped",
+              "confidence": 0.0,
+              "document_type": "Unknown"
+            },
+            {
+              "page_number": 9,
+              "document_name": "patient.pdf",
+              "text": "",
+              "extraction_method": "ocr_skipped",
+              "confidence": 0.0,
+              "document_type": "Unknown"
+            },
+            {
+              "page_number": 10,
+              "document_name": "patient.pdf",
+              "text": "",
+              "extraction_method": "ocr_skipped",
+              "confidence": 0.0,
+              "document_type": "Unknown"
+            }
+          ],
+          "decision": "replan",
+          "duration": 0.6361321000149474,
+          "success": true
+        }
+      ],
+      "steps": 2,
+      "status": "running",
+      "completion_score": 0.0,
+      "next_decision": {
+        "action": "extract_facts",
+        "goal": "Extract evidence-backed clinical facts",
+        "reasoning": "Pages exist but patient facts are missing.",
+        "query": null
+      },
+      "summary_json": null,
+      "summary_report": null,
+      "warnings": [
+        "All pages require OCR, but Tesseract is unavailable or OCR budget is zero. Draft will contain only review-required placeholders."
+      ],
+      "tool_failures": [],
+      "completed_actions": [
+        "extract_pdf",
+        "extract_facts"
+      ]
+    },
+    "decision": "replan",
+    "duration": 0.002475300047080964,
+    "success": true
+  },
+  {
+    "step": 3,
+    "goal": "Search for principal diagnosis",
+    "reasoning": "Principal diagnosis is required and missing.",
+    "selected_tool": "search",
+    "input": {
+      "action": "search",
+      "goal": "Search for principal diagnosis",
+      "reasoning": "Principal diagnosis is required and missing.",
+      "query": "principal diagnosis discharge diagnosis"
+    },
+    "output": [],
+    "decision": "replan",
+    "duration": 7.199996616691351e-06,
+    "success": true
+  },
+  {
+    "step": 4,
+    "goal": "Detect contradictions",
+    "reasoning": "Clinical evidence must be checked for contradictory values.",
+    "selected_tool": "detect_conflicts",
+    "input": {
+      "action": "detect_conflicts",
+      "goal": "Detect contradictions",
+      "reasoning": "Clinical evidence must be checked for contradictory values.",
+      "query": null
+    },
+    "output": {
+      "patient_id": "patient_fast",
+      "input_pdf": "patient.pdf",
+      "document_name": "patient.pdf",
+      "pages": [
+        {
+          "page_number": 1,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 2,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 3,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 4,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 5,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 6,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 7,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 8,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 9,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 10,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 11,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 12,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 13,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 14,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 15,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 16,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 17,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 18,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 19,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 20,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 21,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 22,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 23,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 24,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 25,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 26,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 27,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 28,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 29,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 30,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 31,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 32,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 33,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 34,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 35,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 36,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 37,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 38,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 39,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 40,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 41,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 42,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 43,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 44,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 45,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 46,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 47,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 48,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 49,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 50,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 51,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 52,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 53,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 54,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 55,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 56,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 57,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 58,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 59,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 60,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 61,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 62,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 63,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 64,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 65,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 66,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 67,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 68,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 69,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 70,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 71,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        }
+      ],
+      "demographics": {},
+      "admission_date": null,
+      "discharge_date": null,
+      "principal_diagnosis": null,
+      "secondary_diagnoses": [],
+      "hospital_course": null,
+      "procedures": [],
+      "allergies": [],
+      "admission_medications": [],
+      "discharge_medications": [],
+      "medication_reconciliation": {
+        "added": [],
+        "removed": [],
+        "modified": [],
+        "unexplained": []
+      },
+      "follow_up": [],
+      "pending_results": [],
+      "discharge_condition": null,
+      "conflicts": [],
+      "escalations": [],
+      "evidence_store": [],
+      "trace": [
+        {
+          "step": 1,
+          "goal": "Ingest and classify PDF pages",
+          "reasoning": "No page evidence has been extracted yet.",
+          "selected_tool": "extract_pdf",
+          "input": {
+            "action": "extract_pdf",
+            "goal": "Ingest and classify PDF pages",
+            "reasoning": "No page evidence has been extracted yet.",
+            "query": null
+          },
+          "output": [
+            {
+              "page_number": 1,
+              "document_name": "patient.pdf",
+              "text": "",
+              "extraction_method": "ocr_skipped",
+              "confidence": 0.0,
+              "document_type": "Unknown"
+            },
+            {
+              "page_number": 2,
+              "document_name": "patient.pdf",
+              "text": "",
+              "extraction_method": "ocr_skipped",
+              "confidence": 0.0,
+              "document_type": "Unknown"
+            },
+            {
+              "page_number": 3,
+              "document_name": "patient.pdf",
+              "text": "",
+              "extraction_method": "ocr_skipped",
+              "confidence": 0.0,
+              "document_type": "Unknown"
+            },
+            {
+              "page_number": 4,
+              "document_name": "patient.pdf",
+              "text": "",
+              "extraction_method": "ocr_skipped",
+              "confidence": 0.0,
+              "document_type": "Unknown"
+            },
+            {
+              "page_number": 5,
+              "document_name": "patient.pdf",
+              "text": "",
+              "extraction_method": "ocr_skipped",
+              "confidence": 0.0,
+              "document_type": "Unknown"
+            },
+            {
+              "page_number": 6,
+              "document_name": "patient.pdf",
+              "text": "",
+              "extraction_method": "ocr_skipped",
+              "confidence": 0.0,
+              "document_type": "Unknown"
+            },
+            {
+              "page_number": 7,
+              "document_name": "patient.pdf",
+              "text": "",
+              "extraction_method": "ocr_skipped",
+              "confidence": 0.0,
+              "document_type": "Unknown"
+            },
+            {
+              "page_number": 8,
+              "document_name": "patient.pdf",
+              "text": "",
+              "extraction_method": "ocr_skipped",
+              "confidence": 0.0,
+              "document_type": "Unknown"
+            },
+            {
+              "page_number": 9,
+              "document_name": "patient.pdf",
+              "text": "",
+              "extraction_method": "ocr_skipped",
+              "confidence": 0.0,
+              "document_type": "Unknown"
+            },
+            {
+              "page_number": 10,
+              "document_name": "patient.pdf",
+              "text": "",
+              "extraction_method": "ocr_skipped",
+              "confidence": 0.0,
+              "document_type": "Unknown"
+            }
+          ],
+          "decision": "replan",
+          "duration": 0.6361321000149474,
+          "success": true
+        },
+        {
+          "step": 2,
+          "goal": "Extract evidence-backed clinical facts",
+          "reasoning": "Pages exist but patient facts are missing.",
+          "selected_tool": "extract_facts",
+          "input": {
+            "action": "extract_facts",
+            "goal": "Extract evidence-backed clinical facts",
+            "reasoning": "Pages exist but patient facts are missing.",
+            "query": null
+          },
+          "output": {
+            "patient_id": "patient_fast",
+            "input_pdf": "patient.pdf",
+            "document_name": "patient.pdf",
+            "pages": [
+              {
+                "page_number": 1,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 2,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 3,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 4,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 5,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 6,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 7,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 8,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 9,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 10,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 11,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 12,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 13,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 14,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 15,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 16,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 17,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 18,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 19,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 20,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 21,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 22,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 23,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 24,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 25,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 26,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 27,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 28,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 29,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 30,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 31,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 32,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 33,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 34,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 35,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 36,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 37,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 38,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 39,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 40,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 41,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 42,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 43,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 44,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 45,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 46,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 47,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 48,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 49,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 50,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 51,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 52,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 53,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 54,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 55,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 56,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 57,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 58,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 59,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 60,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 61,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 62,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 63,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 64,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 65,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 66,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 67,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 68,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 69,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 70,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 71,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              }
+            ],
+            "demographics": {},
+            "admission_date": null,
+            "discharge_date": null,
+            "principal_diagnosis": null,
+            "secondary_diagnoses": [],
+            "hospital_course": null,
+            "procedures": [],
+            "allergies": [],
+            "admission_medications": [],
+            "discharge_medications": [],
+            "medication_reconciliation": {
+              "added": [],
+              "removed": [],
+              "modified": [],
+              "unexplained": []
+            },
+            "follow_up": [],
+            "pending_results": [],
+            "discharge_condition": null,
+            "conflicts": [],
+            "escalations": [],
+            "evidence_store": [],
+            "trace": [
+              {
+                "step": 1,
+                "goal": "Ingest and classify PDF pages",
+                "reasoning": "No page evidence has been extracted yet.",
+                "selected_tool": "extract_pdf",
+                "input": {
+                  "action": "extract_pdf",
+                  "goal": "Ingest and classify PDF pages",
+                  "reasoning": "No page evidence has been extracted yet.",
+                  "query": null
+                },
+                "output": [
+                  {
+                    "page_number": 1,
+                    "document_name": "patient.pdf",
+                    "text": "",
+                    "extraction_method": "ocr_skipped",
+                    "confidence": 0.0,
+                    "document_type": "Unknown"
+                  },
+                  {
+                    "page_number": 2,
+                    "document_name": "patient.pdf",
+                    "text": "",
+                    "extraction_method": "ocr_skipped",
+                    "confidence": 0.0,
+                    "document_type": "Unknown"
+                  },
+                  {
+                    "page_number": 3,
+                    "document_name": "patient.pdf",
+                    "text": "",
+                    "extraction_method": "ocr_skipped",
+                    "confidence": 0.0,
+                    "document_type": "Unknown"
+                  },
+                  {
+                    "page_number": 4,
+                    "document_name": "patient.pdf",
+                    "text": "",
+                    "extraction_method": "ocr_skipped",
+                    "confidence": 0.0,
+                    "document_type": "Unknown"
+                  },
+                  {
+                    "page_number": 5,
+                    "document_name": "patient.pdf",
+                    "text": "",
+                    "extraction_method": "ocr_skipped",
+                    "confidence": 0.0,
+                    "document_type": "Unknown"
+                  },
+                  {
+                    "page_number": 6,
+                    "document_name": "patient.pdf",
+                    "text": "",
+                    "extraction_method": "ocr_skipped",
+                    "confidence": 0.0,
+                    "document_type": "Unknown"
+                  },
+                  {
+                    "page_number": 7,
+                    "document_name": "patient.pdf",
+                    "text": "",
+                    "extraction_method": "ocr_skipped",
+                    "confidence": 0.0,
+                    "document_type": "Unknown"
+                  },
+                  {
+                    "page_number": 8,
+                    "document_name": "patient.pdf",
+                    "text": "",
+                    "extraction_method": "ocr_skipped",
+                    "confidence": 0.0,
+                    "document_type": "Unknown"
+                  },
+                  {
+                    "page_number": 9,
+                    "document_name": "patient.pdf",
+                    "text": "",
+                    "extraction_method": "ocr_skipped",
+                    "confidence": 0.0,
+                    "document_type": "Unknown"
+                  },
+                  {
+                    "page_number": 10,
+                    "document_name": "patient.pdf",
+                    "text": "",
+                    "extraction_method": "ocr_skipped",
+                    "confidence": 0.0,
+                    "document_type": "Unknown"
+                  }
+                ],
+                "decision": "replan",
+                "duration": 0.6361321000149474,
+                "success": true
+              }
+            ],
+            "steps": 2,
+            "status": "running",
+            "completion_score": 0.0,
+            "next_decision": {
+              "action": "extract_facts",
+              "goal": "Extract evidence-backed clinical facts",
+              "reasoning": "Pages exist but patient facts are missing.",
+              "query": null
+            },
+            "summary_json": null,
+            "summary_report": null,
+            "warnings": [
+              "All pages require OCR, but Tesseract is unavailable or OCR budget is zero. Draft will contain only review-required placeholders."
+            ],
+            "tool_failures": [],
+            "completed_actions": [
+              "extract_pdf",
+              "extract_facts"
+            ]
+          },
+          "decision": "replan",
+          "duration": 0.002475300047080964,
+          "success": true
+        },
+        {
+          "step": 3,
+          "goal": "Search for principal diagnosis",
+          "reasoning": "Principal diagnosis is required and missing.",
+          "selected_tool": "search",
+          "input": {
+            "action": "search",
+            "goal": "Search for principal diagnosis",
+            "reasoning": "Principal diagnosis is required and missing.",
+            "query": "principal diagnosis discharge diagnosis"
+          },
+          "output": [],
+          "decision": "replan",
+          "duration": 7.199996616691351e-06,
+          "success": true
+        }
+      ],
+      "steps": 4,
+      "status": "running",
+      "completion_score": 0.0,
+      "next_decision": {
+        "action": "detect_conflicts",
+        "goal": "Detect contradictions",
+        "reasoning": "Clinical evidence must be checked for contradictory values.",
+        "query": null
+      },
+      "summary_json": null,
+      "summary_report": null,
+      "warnings": [
+        "All pages require OCR, but Tesseract is unavailable or OCR budget is zero. Draft will contain only review-required placeholders."
+      ],
+      "tool_failures": [],
+      "completed_actions": [
+        "extract_pdf",
+        "extract_facts",
+        "search",
+        "detect_conflicts"
+      ]
+    },
+    "decision": "replan",
+    "duration": 1.7200014553964138e-05,
+    "success": true
+  },
+  {
+    "step": 5,
+    "goal": "Validate support and escalate unsafe fields",
+    "reasoning": "Summary cannot be generated until unsupported fields are guarded.",
+    "selected_tool": "safety_review",
+    "input": {
+      "action": "safety_review",
+      "goal": "Validate support and escalate unsafe fields",
+      "reasoning": "Summary cannot be generated until unsupported fields are guarded.",
+      "query": null
+    },
+    "output": {
+      "patient_id": "patient_fast",
+      "input_pdf": "patient.pdf",
+      "document_name": "patient.pdf",
+      "pages": [
+        {
+          "page_number": 1,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 2,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 3,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 4,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 5,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 6,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 7,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 8,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 9,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 10,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 11,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 12,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 13,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 14,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 15,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 16,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 17,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 18,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 19,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 20,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 21,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 22,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 23,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 24,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 25,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 26,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 27,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 28,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 29,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 30,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 31,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 32,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 33,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 34,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 35,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 36,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 37,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 38,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 39,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 40,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 41,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 42,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 43,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 44,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 45,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 46,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 47,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 48,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 49,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 50,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 51,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 52,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 53,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 54,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 55,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 56,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 57,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 58,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 59,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 60,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 61,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 62,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 63,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 64,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 65,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 66,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 67,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 68,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 69,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 70,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        },
+        {
+          "page_number": 71,
+          "document_name": "patient.pdf",
+          "text": "",
+          "extraction_method": "ocr_skipped",
+          "confidence": 0.0,
+          "document_type": "Unknown"
+        }
+      ],
+      "demographics": {},
+      "admission_date": null,
+      "discharge_date": null,
+      "principal_diagnosis": null,
+      "secondary_diagnoses": [],
+      "hospital_course": null,
+      "procedures": [],
+      "allergies": [],
+      "admission_medications": [],
+      "discharge_medications": [],
+      "medication_reconciliation": {
+        "added": [],
+        "removed": [],
+        "modified": [],
+        "unexplained": []
+      },
+      "follow_up": [],
+      "pending_results": [],
+      "discharge_condition": null,
+      "conflicts": [],
+      "escalations": [
+        {
+          "priority": "routine",
+          "reason": "Missing or unsupported field: admission_date",
+          "evidence": [],
+          "created_at": "2026-06-02 08:55:37.622057+00:00"
+        },
+        {
+          "priority": "routine",
+          "reason": "Missing or unsupported field: discharge_date",
+          "evidence": [],
+          "created_at": "2026-06-02 08:55:37.622057+00:00"
+        },
+        {
+          "priority": "routine",
+          "reason": "Missing or unsupported field: principal_diagnosis",
+          "evidence": [],
+          "created_at": "2026-06-02 08:55:37.622057+00:00"
+        },
+        {
+          "priority": "routine",
+          "reason": "Missing or unsupported field: hospital_course",
+          "evidence": [],
+          "created_at": "2026-06-02 08:55:37.622057+00:00"
+        },
+        {
+          "priority": "routine",
+          "reason": "Missing or unsupported field: allergies",
+          "evidence": [],
+          "created_at": "2026-06-02 08:55:37.622057+00:00"
+        },
+        {
+          "priority": "routine",
+          "reason": "Missing or unsupported field: discharge_medications",
+          "evidence": [],
+          "created_at": "2026-06-02 08:55:37.622057+00:00"
+        },
+        {
+          "priority": "routine",
+          "reason": "Missing or unsupported field: follow_up",
+          "evidence": [],
+          "created_at": "2026-06-02 08:55:37.622057+00:00"
+        },
+        {
+          "priority": "routine",
+          "reason": "Missing or unsupported field: discharge_condition",
+          "evidence": [],
+          "created_at": "2026-06-02 08:55:37.622057+00:00"
+        },
+        {
+          "priority": "urgent",
+          "reason": "OCR skipped or failed for 71 page(s): 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20...",
+          "evidence": [],
+          "created_at": "2026-06-02 08:55:37.622057+00:00"
+        }
+      ],
+      "evidence_store": [],
+      "trace": [
+        {
+          "step": 1,
+          "goal": "Ingest and classify PDF pages",
+          "reasoning": "No page evidence has been extracted yet.",
+          "selected_tool": "extract_pdf",
+          "input": {
+            "action": "extract_pdf",
+            "goal": "Ingest and classify PDF pages",
+            "reasoning": "No page evidence has been extracted yet.",
+            "query": null
+          },
+          "output": [
+            {
+              "page_number": 1,
+              "document_name": "patient.pdf",
+              "text": "",
+              "extraction_method": "ocr_skipped",
+              "confidence": 0.0,
+              "document_type": "Unknown"
+            },
+            {
+              "page_number": 2,
+              "document_name": "patient.pdf",
+              "text": "",
+              "extraction_method": "ocr_skipped",
+              "confidence": 0.0,
+              "document_type": "Unknown"
+            },
+            {
+              "page_number": 3,
+              "document_name": "patient.pdf",
+              "text": "",
+              "extraction_method": "ocr_skipped",
+              "confidence": 0.0,
+              "document_type": "Unknown"
+            },
+            {
+              "page_number": 4,
+              "document_name": "patient.pdf",
+              "text": "",
+              "extraction_method": "ocr_skipped",
+              "confidence": 0.0,
+              "document_type": "Unknown"
+            },
+            {
+              "page_number": 5,
+              "document_name": "patient.pdf",
+              "text": "",
+              "extraction_method": "ocr_skipped",
+              "confidence": 0.0,
+              "document_type": "Unknown"
+            },
+            {
+              "page_number": 6,
+              "document_name": "patient.pdf",
+              "text": "",
+              "extraction_method": "ocr_skipped",
+              "confidence": 0.0,
+              "document_type": "Unknown"
+            },
+            {
+              "page_number": 7,
+              "document_name": "patient.pdf",
+              "text": "",
+              "extraction_method": "ocr_skipped",
+              "confidence": 0.0,
+              "document_type": "Unknown"
+            },
+            {
+              "page_number": 8,
+              "document_name": "patient.pdf",
+              "text": "",
+              "extraction_method": "ocr_skipped",
+              "confidence": 0.0,
+              "document_type": "Unknown"
+            },
+            {
+              "page_number": 9,
+              "document_name": "patient.pdf",
+              "text": "",
+              "extraction_method": "ocr_skipped",
+              "confidence": 0.0,
+              "document_type": "Unknown"
+            },
+            {
+              "page_number": 10,
+              "document_name": "patient.pdf",
+              "text": "",
+              "extraction_method": "ocr_skipped",
+              "confidence": 0.0,
+              "document_type": "Unknown"
+            }
+          ],
+          "decision": "replan",
+          "duration": 0.6361321000149474,
+          "success": true
+        },
+        {
+          "step": 2,
+          "goal": "Extract evidence-backed clinical facts",
+          "reasoning": "Pages exist but patient facts are missing.",
+          "selected_tool": "extract_facts",
+          "input": {
+            "action": "extract_facts",
+            "goal": "Extract evidence-backed clinical facts",
+            "reasoning": "Pages exist but patient facts are missing.",
+            "query": null
+          },
+          "output": {
+            "patient_id": "patient_fast",
+            "input_pdf": "patient.pdf",
+            "document_name": "patient.pdf",
+            "pages": [
+              {
+                "page_number": 1,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 2,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 3,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 4,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 5,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 6,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 7,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 8,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 9,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 10,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 11,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 12,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 13,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 14,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 15,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 16,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 17,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 18,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 19,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 20,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 21,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 22,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 23,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 24,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 25,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 26,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 27,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 28,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 29,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 30,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 31,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 32,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 33,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 34,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 35,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 36,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 37,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 38,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 39,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 40,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 41,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 42,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 43,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 44,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 45,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 46,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 47,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 48,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 49,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 50,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 51,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 52,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 53,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 54,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 55,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 56,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 57,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 58,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 59,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 60,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 61,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 62,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 63,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 64,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 65,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 66,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 67,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 68,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 69,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 70,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 71,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              }
+            ],
+            "demographics": {},
+            "admission_date": null,
+            "discharge_date": null,
+            "principal_diagnosis": null,
+            "secondary_diagnoses": [],
+            "hospital_course": null,
+            "procedures": [],
+            "allergies": [],
+            "admission_medications": [],
+            "discharge_medications": [],
+            "medication_reconciliation": {
+              "added": [],
+              "removed": [],
+              "modified": [],
+              "unexplained": []
+            },
+            "follow_up": [],
+            "pending_results": [],
+            "discharge_condition": null,
+            "conflicts": [],
+            "escalations": [],
+            "evidence_store": [],
+            "trace": [
+              {
+                "step": 1,
+                "goal": "Ingest and classify PDF pages",
+                "reasoning": "No page evidence has been extracted yet.",
+                "selected_tool": "extract_pdf",
+                "input": {
+                  "action": "extract_pdf",
+                  "goal": "Ingest and classify PDF pages",
+                  "reasoning": "No page evidence has been extracted yet.",
+                  "query": null
+                },
+                "output": [
+                  {
+                    "page_number": 1,
+                    "document_name": "patient.pdf",
+                    "text": "",
+                    "extraction_method": "ocr_skipped",
+                    "confidence": 0.0,
+                    "document_type": "Unknown"
+                  },
+                  {
+                    "page_number": 2,
+                    "document_name": "patient.pdf",
+                    "text": "",
+                    "extraction_method": "ocr_skipped",
+                    "confidence": 0.0,
+                    "document_type": "Unknown"
+                  },
+                  {
+                    "page_number": 3,
+                    "document_name": "patient.pdf",
+                    "text": "",
+                    "extraction_method": "ocr_skipped",
+                    "confidence": 0.0,
+                    "document_type": "Unknown"
+                  },
+                  {
+                    "page_number": 4,
+                    "document_name": "patient.pdf",
+                    "text": "",
+                    "extraction_method": "ocr_skipped",
+                    "confidence": 0.0,
+                    "document_type": "Unknown"
+                  },
+                  {
+                    "page_number": 5,
+                    "document_name": "patient.pdf",
+                    "text": "",
+                    "extraction_method": "ocr_skipped",
+                    "confidence": 0.0,
+                    "document_type": "Unknown"
+                  },
+                  {
+                    "page_number": 6,
+                    "document_name": "patient.pdf",
+                    "text": "",
+                    "extraction_method": "ocr_skipped",
+                    "confidence": 0.0,
+                    "document_type": "Unknown"
+                  },
+                  {
+                    "page_number": 7,
+                    "document_name": "patient.pdf",
+                    "text": "",
+                    "extraction_method": "ocr_skipped",
+                    "confidence": 0.0,
+                    "document_type": "Unknown"
+                  },
+                  {
+                    "page_number": 8,
+                    "document_name": "patient.pdf",
+                    "text": "",
+                    "extraction_method": "ocr_skipped",
+                    "confidence": 0.0,
+                    "document_type": "Unknown"
+                  },
+                  {
+                    "page_number": 9,
+                    "document_name": "patient.pdf",
+                    "text": "",
+                    "extraction_method": "ocr_skipped",
+                    "confidence": 0.0,
+                    "document_type": "Unknown"
+                  },
+                  {
+                    "page_number": 10,
+                    "document_name": "patient.pdf",
+                    "text": "",
+                    "extraction_method": "ocr_skipped",
+                    "confidence": 0.0,
+                    "document_type": "Unknown"
+                  }
+                ],
+                "decision": "replan",
+                "duration": 0.6361321000149474,
+                "success": true
+              }
+            ],
+            "steps": 2,
+            "status": "running",
+            "completion_score": 0.0,
+            "next_decision": {
+              "action": "extract_facts",
+              "goal": "Extract evidence-backed clinical facts",
+              "reasoning": "Pages exist but patient facts are missing.",
+              "query": null
+            },
+            "summary_json": null,
+            "summary_report": null,
+            "warnings": [
+              "All pages require OCR, but Tesseract is unavailable or OCR budget is zero. Draft will contain only review-required placeholders."
+            ],
+            "tool_failures": [],
+            "completed_actions": [
+              "extract_pdf",
+              "extract_facts"
+            ]
+          },
+          "decision": "replan",
+          "duration": 0.002475300047080964,
+          "success": true
+        },
+        {
+          "step": 3,
+          "goal": "Search for principal diagnosis",
+          "reasoning": "Principal diagnosis is required and missing.",
+          "selected_tool": "search",
+          "input": {
+            "action": "search",
+            "goal": "Search for principal diagnosis",
+            "reasoning": "Principal diagnosis is required and missing.",
+            "query": "principal diagnosis discharge diagnosis"
+          },
+          "output": [],
+          "decision": "replan",
+          "duration": 7.199996616691351e-06,
+          "success": true
+        },
+        {
+          "step": 4,
+          "goal": "Detect contradictions",
+          "reasoning": "Clinical evidence must be checked for contradictory values.",
+          "selected_tool": "detect_conflicts",
+          "input": {
+            "action": "detect_conflicts",
+            "goal": "Detect contradictions",
+            "reasoning": "Clinical evidence must be checked for contradictory values.",
+            "query": null
+          },
+          "output": {
+            "patient_id": "patient_fast",
+            "input_pdf": "patient.pdf",
+            "document_name": "patient.pdf",
+            "pages": [
+              {
+                "page_number": 1,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 2,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 3,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 4,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 5,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 6,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 7,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 8,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 9,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 10,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 11,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 12,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 13,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 14,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 15,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 16,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 17,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 18,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 19,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 20,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 21,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 22,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 23,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 24,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 25,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 26,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 27,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 28,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 29,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 30,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 31,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 32,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 33,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 34,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 35,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 36,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 37,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 38,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 39,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 40,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 41,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 42,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 43,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 44,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 45,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 46,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 47,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 48,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 49,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 50,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 51,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 52,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 53,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 54,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 55,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 56,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 57,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 58,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 59,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 60,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 61,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 62,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 63,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 64,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 65,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 66,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 67,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 68,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 69,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 70,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              },
+              {
+                "page_number": 71,
+                "document_name": "patient.pdf",
+                "text": "",
+                "extraction_method": "ocr_skipped",
+                "confidence": 0.0,
+                "document_type": "Unknown"
+              }
+            ],
+            "demographics": {},
+            "admission_date": null,
+            "discharge_date": null,
+            "principal_diagnosis": null,
+            "secondary_diagnoses": [],
+            "hospital_course": null,
+            "procedures": [],
+            "allergies": [],
+            "admission_medications": [],
+            "discharge_medications": [],
+            "medication_reconciliation": {
+              "added": [],
+              "removed": [],
+              "modified": [],
+              "unexplained": []
+            },
+            "follow_up": [],
+            "pending_results": [],
+            "discharge_condition": null,
+            "conflicts": [],
+            "escalations": [],
+            "evidence_store": [],
+            "trace": [
+              {
+                "step": 1,
+                "goal": "Ingest and classify PDF pages",
+                "reasoning": "No page evidence has been extracted yet.",
+                "selected_tool": "extract_pdf",
+                "input": {
+                  "action": "extract_pdf",
+                  "goal": "Ingest and classify PDF pages",
+                  "reasoning": "No page evidence has been extracted yet.",
+                  "query": null
+                },
+                "output": [
+                  {
+                    "page_number": 1,
+                    "document_name": "patient.pdf",
+                    "text": "",
+                    "extraction_method": "ocr_skipped",
+                    "confidence": 0.0,
+                    "document_type": "Unknown"
+                  },
+                  {
+                    "page_number": 2,
+                    "document_name": "patient.pdf",
+                    "text": "",
+                    "extraction_method": "ocr_skipped",
+                    "confidence": 0.0,
+                    "document_type": "Unknown"
+                  },
+                  {
+                    "page_number": 3,
+                    "document_name": "patient.pdf",
+                    "text": "",
+                    "extraction_method": "ocr_skipped",
+                    "confidence": 0.0,
+                    "document_type": "Unknown"
+                  },
+                  {
+                    "page_number": 4,
+                    "document_name": "patient.pdf",
+                    "text": "",
+                    "extraction_method": "ocr_skipped",
+                    "confidence": 0.0,
+                    "document_type": "Unknown"
+                  },
+                  {
+                    "page_number": 5,
+                    "document_name": "patient.pdf",
+                    "text": "",
+                    "extraction_method": "ocr_skipped",
+                    "confidence": 0.0,
+                    "document_type": "Unknown"
+                  },
+                  {
+                    "page_number": 6,
+                    "document_name": "patient.pdf",
+                    "text": "",
+                    "extraction_method": "ocr_skipped",
+                    "confidence": 0.0,
+                    "document_type": "Unknown"
+                  },
+                  {
+                    "page_number": 7,
+                    "document_name": "patient.pdf",
+                    "text": "",
+                    "extraction_method": "ocr_skipped",
+                    "confidence": 0.0,
+                    "document_type": "Unknown"
+                  },
+                  {
+                    "page_number": 8,
+                    "document_name": "patient.pdf",
+                    "text": "",
+                    "extraction_method": "ocr_skipped",
+                    "confidence": 0.0,
+                    "document_type": "Unknown"
+                  },
+                  {
+                    "page_number": 9,
+                    "document_name": "patient.pdf",
+                    "text": "",
+                    "extraction_method": "ocr_skipped",
+                    "confidence": 0.0,
+                    "document_type": "Unknown"
+                  },
+                  {
+                    "page_number": 10,
+                    "document_name": "patient.pdf",
+                    "text": "",
+                    "extraction_method": "ocr_skipped",
+                    "confidence": 0.0,
+                    "document_type": "Unknown"
+                  }
+                ],
+                "decision": "replan",
+                "duration": 0.6361321000149474,
+                "success": true
+              },
+              {
+                "step": 2,
+                "goal": "Extract evidence-backed clinical facts",
+                "reasoning": "Pages exist but patient facts are missing.",
+                "selected_tool": "extract_facts",
+                "input": {
+                  "action": "extract_facts",
+                  "goal": "Extract evidence-backed clinical facts",
+                  "reasoning": "Pages exist but patient facts are missing.",
+                  "query": null
+                },
+                "output": {
+                  "patient_id": "patient_fast",
+                  "input_pdf": "patient.pdf",
+                  "document_name": "patient.pdf",
+                  "pages": [
+                    {
+                      "page_number": 1,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 2,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 3,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 4,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 5,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 6,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 7,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 8,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 9,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 10,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 11,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 12,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 13,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 14,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 15,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 16,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 17,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 18,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 19,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 20,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 21,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 22,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 23,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 24,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 25,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 26,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 27,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 28,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 29,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 30,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 31,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 32,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 33,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 34,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 35,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 36,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 37,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 38,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 39,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 40,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 41,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 42,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 43,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 44,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 45,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 46,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 47,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 48,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 49,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 50,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 51,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 52,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 53,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 54,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 55,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 56,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 57,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 58,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 59,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 60,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 61,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 62,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 63,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 64,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 65,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 66,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 67,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 68,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 69,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 70,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    },
+                    {
+                      "page_number": 71,
+                      "document_name": "patient.pdf",
+                      "text": "",
+                      "extraction_method": "ocr_skipped",
+                      "confidence": 0.0,
+                      "document_type": "Unknown"
+                    }
+                  ],
+                  "demographics": {},
+                  "admission_date": null,
+                  "discharge_date": null,
+                  "principal_diagnosis": null,
+                  "secondary_diagnoses": [],
+                  "hospital_course": null,
+                  "procedures": [],
+                  "allergies": [],
+                  "admission_medications": [],
+                  "discharge_medications": [],
+                  "medication_reconciliation": {
+                    "added": [],
+                    "removed": [],
+                    "modified": [],
+                    "unexplained": []
+                  },
+                  "follow_up": [],
+                  "pending_results": [],
+                  "discharge_condition": null,
+                  "conflicts": [],
+                  "escalations": [],
+                  "evidence_store": [],
+                  "trace": [
+                    {
+                      "step": 1,
+                      "goal": "Ingest and classify PDF pages",
+                      "reasoning": "No page evidence has been extracted yet.",
+                      "selected_tool": "extract_pdf",
+                      "input": {
+                        "action": "extract_pdf",
+                        "goal": "Ingest and classify PDF pages",
+                        "reasoning": "No page evidence has been extracted yet.",
+                        "query": null
+                      },
+                      "output": [
+                        {
+                          "page_number": 1,
+                          "document_name": "patient.pdf",
+                          "text": "",
+                          "extraction_method": "ocr_skipped",
+                          "confidence": 0.0,
+                          "document_type": "Unknown"
+                        },
+                        {
+                          "page_number": 2,
+                          "document_name": "patient.pdf",
+                          "text": "",
+                          "extraction_method": "ocr_skipped",
+                          "confidence": 0.0,
+                          "document_type": "Unknown"
+                        },
+                        {
+                          "page_number": 3,
+                          "document_name": "patient.pdf",
+                          "text": "",
+                          "extraction_method": "ocr_skipped",
+                          "confidence": 0.0,
+                          "document_type": "Unknown"
+                        },
+                        {
+                          "page_number": 4,
+                          "document_name": "patient.pdf",
+                          "text": "",
+                          "extraction_method": "ocr_skipped",
+                          "confidence": 0.0,
+                          "document_type": "Unknown"
+                        },
+                        {
+                          "page_number": 5,
+                          "document_name": "patient.pdf",
+                          "text": "",
+                          "extraction_method": "ocr_skipped",
+                          "confidence": 0.0,
+                          "document_type": "Unknown"
+                        },
+                        {
+                          "page_number": 6,
+                          "document_name": "patient.pdf",
+                          "text": "",
+                          "extraction_method": "ocr_skipped",
+                          "confidence": 0.0,
+                          "document_type": "Unknown"
+                        },
+                        {
+                          "page_number": 7,
+                          "document_name": "patient.pdf",
+                          "text": "",
+                          "extraction_method": "ocr_skipped",
+                          "confidence": 0.0,
+                          "document_type": "Unknown"
+                        },
+                        {
+                          "page_number": 8,
+                          "document_name": "patient.pdf",
+                          "text": "",
+                          "extraction_method": "ocr_skipped",
+                          "confidence": 0.0,
+                          "document_type": "Unknown"
+                        },
+                        {
+                          "page_number": 9,
+                          "document_name": "patient.pdf",
+                          "text": "",
+                          "extraction_method": "ocr_skipped",
+                          "confidence": 0.0,
+                          "document_type": "Unknown"
+                        },
+                        {
+                          "page_number": 10,
+                          "document_name": "patient.pdf",
+                          "text": "",
+                          "extraction_method": "ocr_skipped",
+                          "confidence": 0.0,
+                          "document_type": "Unknown"
+                        }
+                      ],
+                      "decision": "replan",
+                      "duration": 0.6361321000149474,
+                      "success": true
+                    }
+                  ],
+                  "steps": 2,
+                  "status": "running",
+                  "completion_score": 0.0,
+                  "next_decision": {
+                    "action": "extract_facts",
+                    "goal": "Extract evidence-backed clinical facts",
+                    "reasoning": "Pages exist but patient facts are missing.",
+                    "query": null
+                  },
+                  "summary_json": null,
+                  "summary_report": null,
+                  "warnings": [
+                    "All pages require OCR, but Tesseract is unavailable or OCR budget is zero. Draft will contain only review-required placeholders."
+                  ],
+                  "tool_failures": [],
+                  "completed_actions": [
+                    "extract_pdf",
+                    "extract_facts"
+                  ]
+                },
+                "decision": "replan",
+                "duration": 0.002475300047080964,
+                "success": true
+              },
+              {
+                "step": 3,
+                "goal": "Search for principal diagnosis",
+                "reasoning": "Principal diagnosis is required and missing.",
+                "selected_tool": "search",
+                "input": {
+                  "action": "search",
+                  "goal": "Search for principal diagnosis",
+                  "reasoning": "Principal diagnosis is required and missing.",
+                  "query": "principal diagnosis discharge diagnosis"
+                },
+                "output": [],
+                "decision": "replan",
+                "duration": 7.199996616691351e-06,
+                "success": true
+              }
+            ],
+            "steps": 4,
+            "status": "running",
+            "completion_score": 0.0,
+            "next_decision": {
+              "action": "detect_conflicts",
+              "goal": "Detect contradictions",
+              "reasoning": "Clinical evidence must be checked for contradictory values.",
+              "query": null
+            },
+            "summary_json": null,
+            "summary_report": null,
+            "warnings": [
+              "All pages require OCR, but Tesseract is unavailable or OCR budget is zero. Draft will contain only review-required placeholders."
+            ],
+            "tool_failures": [],
+            "completed_actions": [
+              "extract_pdf",
+              "extract_facts",
+              "search",
+              "detect_conflicts"
+            ]
+          },
+          "decision": "replan",
+          "duration": 1.7200014553964138e-05,
+          "success": true
+        }
+      ],
+      "steps": 5,
+      "status": "partial",
+      "completion_score": 0.0,
+      "next_decision": {
+        "action": "safety_review",
+        "goal": "Validate support and escalate unsafe fields",
+        "reasoning": "Summary cannot be generated until unsupported fields are guarded.",
+        "query": null
+      },
+      "summary_json": {
+        "label": "DRAFT FOR CLINICIAN REVIEW ONLY",
+        "patient_demographics": {
+          "value": "MISSING - CLINICIAN REVIEW REQUIRED",
+          "evidence": []
+        },
+        "admission_date": {
+          "value": "MISSING - CLINICIAN REVIEW REQUIRED",
+          "evidence": []
+        },
+        "discharge_date": {
+          "value": "MISSING - CLINICIAN REVIEW REQUIRED",
+          "evidence": []
+        },
+        "principal_diagnosis": {
+          "value": "MISSING - CLINICIAN REVIEW REQUIRED",
+          "evidence": []
+        },
+        "secondary_diagnoses": [],
+        "hospital_course": {
+          "value": "MISSING - CLINICIAN REVIEW REQUIRED",
+          "evidence": []
+        },
+        "procedures": [],
+        "medications": {
+          "admission": [],
+          "discharge": [
+            {
+              "value": "MISSING - CLINICIAN REVIEW REQUIRED",
+              "evidence": []
+            }
+          ]
+        },
+        "medication_changes": {
+          "added": [],
+          "removed": [],
+          "modified": [],
+          "unexplained": []
+        },
+        "allergies": [
+          {
+            "value": "MISSING - CLINICIAN REVIEW REQUIRED",
+            "evidence": []
+          }
+        ],
+        "follow_up": [
+          {
+            "value": "MISSING - CLINICIAN REVIEW REQUIRED",
+            "evidence": []
+          }
+        ],
+        "pending_results": [
+          {
+            "value": "PENDING RESULT",
+            "evidence": []
+          }
+        ],
+        "discharge_condition": {
+          "value": "MISSING - CLINICIAN REVIEW REQUIRED",
+          "evidence": []
+        },
+        "conflicts": [],
+        "escalations": [
+          {
+            "priority": "routine",
+            "reason": "Missing or unsupported field: admission_date",
+            "evidence": [],
+            "created_at": "2026-06-02 08:55:37.622057+00:00"
+          },
+          {
+            "priority": "routine",
+            "reason": "Missing or unsupported field: discharge_date",
+            "evidence": [],
+            "created_at": "2026-06-02 08:55:37.622057+00:00"
+          },
+          {
+            "priority": "routine",
+            "reason": "Missing or unsupported field: principal_diagnosis",
+            "evidence": [],
+            "created_at": "2026-06-02 08:55:37.622057+00:00"
+          },
+          {
+            "priority": "routine",
+            "reason": "Missing or unsupported field: hospital_course",
+            "evidence": [],
+            "created_at": "2026-06-02 08:55:37.622057+00:00"
+          },
+          {
+            "priority": "routine",
+            "reason": "Missing or unsupported field: allergies",
+            "evidence": [],
+            "created_at": "2026-06-02 08:55:37.622057+00:00"
+          },
+          {
+            "priority": "routine",
+            "reason": "Missing or unsupported field: discharge_medications",
+            "evidence": [],
+            "created_at": "2026-06-02 08:55:37.622057+00:00"
+          },
+          {
+            "priority": "routine",
+            "reason": "Missing or unsupported field: follow_up",
+            "evidence": [],
+            "created_at": "2026-06-02 08:55:37.622057+00:00"
+          },
+          {
+            "priority": "routine",
+            "reason": "Missing or unsupported field: discharge_condition",
+            "evidence": [],
+            "created_at": "2026-06-02 08:55:37.622057+00:00"
+          },
+          {
+            "priority": "urgent",
+            "reason": "OCR skipped or failed for 71 page(s): 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20...",
+            "evidence": [],
+            "created_at": "2026-06-02 08:55:37.622057+00:00"
+          }
+        ]
+      },
+      "summary_report": "# DRAFT FOR CLINICIAN REVIEW ONLY\n\n## Patient Demographics\nMISSING - CLINICIAN REVIEW REQUIRED\nEvidence: No supporting evidence\n\n## Admission Date\nMISSING - CLINICIAN REVIEW REQUIRED\nEvidence: No supporting evidence\n\n## Discharge Date\nMISSING - CLINICIAN REVIEW REQUIRED\nEvidence: No supporting evidence\n\n## Principal Diagnosis\nMISSING - CLINICIAN REVIEW REQUIRED\nEvidence: No supporting evidence\n\n## Hospital Course\nMISSING - CLINICIAN REVIEW REQUIRED\nEvidence: No supporting evidence\n\n## Discharge Condition\nMISSING - CLINICIAN REVIEW REQUIRED\nEvidence: No supporting evidence\n\n## Allergies\nMISSING - CLINICIAN REVIEW REQUIRED\nEvidence: No supporting evidence\n\n## Medications\nAdmission: 0 item(s)\nDischarge: 1 item(s)\n\n## Medication Changes\n{'added': [], 'removed': [], 'modified': [], 'unexplained': []}\n\n## Pending Results\nPENDING RESULT\nEvidence: No supporting evidence\n\n## Conflicts\nNone detected\n\n## Escalations\nROUTINE: Missing or unsupported field: admission_date\nROUTINE: Missing or unsupported field: discharge_date\nROUTINE: Missing or unsupported field: principal_diagnosis\nROUTINE: Missing or unsupported field: hospital_course\nROUTINE: Missing or unsupported field: allergies\nROUTINE: Missing or unsupported field: discharge_medications\nROUTINE: Missing or unsupported field: follow_up\nROUTINE: Missing or unsupported field: discharge_condition\nURGENT: OCR skipped or failed for 71 page(s): 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20...",
+      "warnings": [
+        "All pages require OCR, but Tesseract is unavailable or OCR budget is zero. Draft will contain only review-required placeholders."
+      ],
+      "tool_failures": [],
+      "completed_actions": [
+        "extract_pdf",
+        "extract_facts",
+        "search",
+        "detect_conflicts",
+        "safety_review"
+      ]
+    },
+    "decision": "replan",
+    "duration": 0.00016519997734576464,
+    "success": true
+  }
+]

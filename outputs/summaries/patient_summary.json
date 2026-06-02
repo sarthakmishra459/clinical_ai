@@ -1,0 +1,119 @@
+{
+  "label": "DRAFT FOR CLINICIAN REVIEW ONLY",
+  "patient_demographics": {
+    "value": "MISSING - CLINICIAN REVIEW REQUIRED",
+    "evidence": []
+  },
+  "admission_date": {
+    "value": "MISSING - CLINICIAN REVIEW REQUIRED",
+    "evidence": []
+  },
+  "discharge_date": {
+    "value": "MISSING - CLINICIAN REVIEW REQUIRED",
+    "evidence": []
+  },
+  "principal_diagnosis": {
+    "value": "MISSING - CLINICIAN REVIEW REQUIRED",
+    "evidence": []
+  },
+  "secondary_diagnoses": [],
+  "hospital_course": {
+    "value": "MISSING - CLINICIAN REVIEW REQUIRED",
+    "evidence": []
+  },
+  "procedures": [],
+  "medications": {
+    "admission": [],
+    "discharge": [
+      {
+        "value": "MISSING - CLINICIAN REVIEW REQUIRED",
+        "evidence": []
+      }
+    ]
+  },
+  "medication_changes": {
+    "added": [],
+    "removed": [],
+    "modified": [],
+    "unexplained": []
+  },
+  "allergies": [
+    {
+      "value": "MISSING - CLINICIAN REVIEW REQUIRED",
+      "evidence": []
+    }
+  ],
+  "follow_up": [
+    {
+      "value": "MISSING - CLINICIAN REVIEW REQUIRED",
+      "evidence": []
+    }
+  ],
+  "pending_results": [
+    {
+      "value": "PENDING RESULT",
+      "evidence": []
+    }
+  ],
+  "discharge_condition": {
+    "value": "MISSING - CLINICIAN REVIEW REQUIRED",
+    "evidence": []
+  },
+  "conflicts": [],
+  "escalations": [
+    {
+      "priority": "routine",
+      "reason": "Missing or unsupported field: admission_date",
+      "evidence": [],
+      "created_at": "2026-06-02T09:08:27.300607Z"
+    },
+    {
+      "priority": "routine",
+      "reason": "Missing or unsupported field: discharge_date",
+      "evidence": [],
+      "created_at": "2026-06-02T09:08:27.300607Z"
+    },
+    {
+      "priority": "routine",
+      "reason": "Missing or unsupported field: principal_diagnosis",
+      "evidence": [],
+      "created_at": "2026-06-02T09:08:27.300607Z"
+    },
+    {
+      "priority": "routine",
+      "reason": "Missing or unsupported field: hospital_course",
+      "evidence": [],
+      "created_at": "2026-06-02T09:08:27.300607Z"
+    },
+    {
+      "priority": "routine",
+      "reason": "Missing or unsupported field: allergies",
+      "evidence": [],
+      "created_at": "2026-06-02T09:08:27.300607Z"
+    },
+    {
+      "priority": "routine",
+      "reason": "Missing or unsupported field: discharge_medications",
+      "evidence": [],
+      "created_at": "2026-06-02T09:08:27.300607Z"
+    },
+    {
+      "priority": "routine",
+      "reason": "Missing or unsupported field: follow_up",
+      "evidence": [],
+      "created_at": "2026-06-02T09:08:27.300607Z"
+    },
+    {
+      "priority": "routine",
+      "reason": "Missing or unsupported field: discharge_condition",
+      "evidence": [],
+      "created_at": "2026-06-02T09:08:27.300607Z"
+    },
+    {
+      "priority": "urgent",
+      "reason": "OCR skipped or failed for 68 page(s): 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22...",
+      "evidence": [],
+      "created_at": "2026-06-02T09:08:27.300607Z"
+    }
+  ]
+}

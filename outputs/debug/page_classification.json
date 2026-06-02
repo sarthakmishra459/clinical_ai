@@ -1,0 +1,48 @@
+{
+  "pages": [
+    {
+      "page_number": 1,
+      "document_type": "unknown",
+      "extraction_method": "native+ocr",
+      "confidence": 0.9166666666666667
+    },
+    {
+      "page_number": 2,
+      "document_type": "admission_record",
+      "extraction_method": "native",
+      "confidence": 0.95
+    },
+    {
+      "page_number": 3,
+      "document_type": "progress_note",
+      "extraction_method": "native",
+      "confidence": 0.95
+    },
+    {
+      "page_number": 4,
+      "document_type": "lab_report",
+      "extraction_method": "native",
+      "confidence": 0.95
+    },
+    {
+      "page_number": 5,
+      "document_type": "medication_record",
+      "extraction_method": "native",
+      "confidence": 0.95
+    },
+    {
+      "page_number": 6,
+      "document_type": "discharge_summary",
+      "extraction_method": "native",
+      "confidence": 0.95
+    }
+  ],
+  "summary": {
+    "unknown": 1,
+    "admission_record": 1,
+    "progress_note": 1,
+    "lab_report": 1,
+    "medication_record": 1,
+    "discharge_summary": 1
+  }
+}

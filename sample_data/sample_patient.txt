@@ -1,0 +1,31 @@
+Patient Name: Jane Doe
+MRN: P001
+
+Admission Note
+Admission Date: 01/02/2026
+Chief Complaint: dysuria and fever.
+Home Medications:
+Metformin 500 mg twice daily
+Ibuprofen 400 mg daily
+Allergies: Penicillin
+
+Progress Note
+Hospital Course: Patient was treated with IV ceftriaxone for suspected urinary tract infection. Fever improved and oral intake normalized. No procedure was performed.
+Pending Results: Urine culture final sensitivities pending.
+
+Lab Results
+Urinalysis positive leukocyte esterase and nitrites. Urine culture preliminary gram negative rods.
+
+Medication Record
+Discharge Medications:
+Nitrofurantoin 100 mg bid
+Metformin 500 mg twice daily
+Warfarin 5 mg daily
+Ibuprofen 400 mg daily
+
+Discharge Summary
+Discharge Date: 01/05/2026
+Principal Diagnosis: Urinary Tract Infection
+Discharge Diagnosis: UTI
+Follow Up: Primary care in 7 days.
+Discharge Condition: Stable

@@ -1,0 +1,193 @@
+{
+  "label": "DRAFT FOR CLINICIAN REVIEW ONLY",
+  "patient_demographics": {
+    "value": "MISSING - CLINICIAN REVIEW REQUIRED",
+    "evidence": []
+  },
+  "admission_date": {
+    "value": "MISSING - CLINICIAN REVIEW REQUIRED",
+    "evidence": []
+  },
+  "discharge_date": {
+    "value": "MISSING - CLINICIAN REVIEW REQUIRED",
+    "evidence": []
+  },
+  "principal_diagnosis": {
+    "value": "MISSING - CLINICIAN REVIEW REQUIRED",
+    "evidence": []
+  },
+  "secondary_diagnoses": [],
+  "hospital_course": {
+    "value": "MISSING - CLINICIAN REVIEW REQUIRED",
+    "evidence": []
+  },
+  "procedures": [],
+  "medications": {
+    "admission": [],
+    "discharge": [
+      {
+        "value": "MISSING - CLINICIAN REVIEW REQUIRED",
+        "evidence": []
+      }
+    ]
+  },
+  "medication_changes": {
+    "added": [],
+    "removed": [],
+    "modified": [],
+    "unexplained": []
+  },
+  "allergies": [
+    {
+      "value": "MISSING - CLINICIAN REVIEW REQUIRED",
+      "evidence": []
+    }
+  ],
+  "follow_up": [
+    {
+      "value": "MISSING - CLINICIAN REVIEW REQUIRED",
+      "evidence": []
+    }
+  ],
+  "pending_results": [
+    {
+      "value": "PENDING RESULT",
+      "evidence": []
+    }
+  ],
+  "discharge_condition": {
+    "value": "Pink / Pale / Moist / Dry Abdomen: Soft / Firm / Tender/ |Swallowing Distention / Expelling Flatus difficulty : Yes / No dl Sputum Edema: Present / Absent Location of Edema Skin Perfusion : Warm / Dry / Cool / Diaphoretic / Pale / Flushed / Cyanotic / Jaundiced Temp : Cool / wal /Hot Moisture : Dry / Clammy Loss of Appetite : Yes / No Nausea / Vomiting / Diarrhoea Constipation Dysuria :Yes / No L“ Frequency : Incontinence : Yes / No | Hematuria : Yes/No (~~ Any Drug }Anow) Allergy aie, nNo+",
+    "evidence": [
+      {
+        "id": "852167fcc085",
+        "value": "Pink / Pale / Moist / Dry Abdomen: Soft / Firm / Tender/ |Swallowing Distention / Expelling Flatus difficulty : Yes / No dl Sputum Edema: Present / Absent Location of Edema Skin Perfusion : Warm / Dry / Cool / Diaphoretic / Pale / Flushed / Cyanotic / Jaundiced Temp : Cool / wal /Hot Moisture : Dry / Clammy Loss of Appetite : Yes / No Nausea / Vomiting / Diarrhoea Constipation Dysuria :Yes / No L“ Frequency : Incontinence : Yes / No | Hematuria : Yes/No (~~ Any Drug }Anow) Allergy aie, nNo+",
+        "source_document": "patient 2 (1).pdf",
+        "page": 16,
+        "evidence_text": "Condition : Pink / Pale / Moist / Dry Abdomen: Soft / Firm / Tender/ |Swallowing Distention / Expelling Flatus difficulty : Yes / No dl Sputum Edema: Present / Absent Location of Edema Skin Perfusion : Warm / Dry / Cool / Diaphoretic / Pale / Flushed / Cyanotic / Jaundiced Temp : Cool / wal /Hot Moisture : Dry / Clammy Loss of Appetite : Yes / No Nausea / Vomiting / Diarrhoea Constipation Dysuria :Yes / No L“ Frequency : Incontinence : Yes / No | Hematuria : Yes/No (~~ Any Drug }Anow) Allergy ai",
+        "confidence": "high",
+        "field": "discharge_condition",
+        "document_type": "unknown",
+        "justification": null,
+        "trust_score": null
+      }
+    ]
+  },
+  "conflicts": [
+    {
+      "field": "principal_diagnosis",
+      "values": [
+        "9 a r4 L Vital Signs are General Consent Signed: Yes / No 6 temp 4} [& |Pulse: jf pp /Min |Resp: 22 Db  /Min Height Complaints during admission and its duration Neurulugical Pain Scale Airway / Breathing Wheezing : Yes/No Circulation Skin & Mucous Membrane Gastrointestinal Genitourinary Blood Group SPO2 (if required) GRBS (if required) i 3 hug Pom ante pe © tmnlerag Sone 2 yf Speech : Clear / Slurred L- Oriented: Yes / No ry Speech : Clear / Slurred Level of Consciousness Consciotis / Semiconscious/ Unconscious Visual Impalment : Noné7 Extremity Strength : aril Wears Spectacles / Blind-L R|Unequal 4 . a “il . L“ Hearing Impairment: None |Pain: Yes / No Pupils : Eqtal / Unequal / Reactive / Sluggish Uses Aids / Deaf-L-R Location",
+        "AMORPHOUS URATES PRESENT. \"End of Report™ Pleane correlate laboratory resutts clinical. Contact laboratory for any clarfficatlon, All results are sample specific, c INVESTIGATION RESULT VALUE UNIT REFERENCE RANGE i BIOCHEMISTRY REPORT | SERUM CREATININE 0.85 mg/dL OF - 41.4 .. BLOOD SUGAR (RBS) 496.00 mg/dl 80 - 140 StRUM ELECTROLYTES i S.S0DI -_ ODIUM azz) mnol/L 136 - 150 -POTASSIUM(K+) 3,64 mnovL 35-5 S.CHLORIDE 64.90 mnol/L 90 - 108"
+      ],
+      "sources": [
+        {
+          "id": "4a80cfc67900",
+          "value": "9 a r4 L Vital Signs are General Consent Signed: Yes / No 6 temp 4} [& |Pulse: jf pp /Min |Resp: 22 Db  /Min Height Complaints during admission and its duration Neurulugical Pain Scale Airway / Breathing Wheezing : Yes/No Circulation Skin & Mucous Membrane Gastrointestinal Genitourinary Blood Group SPO2 (if required) GRBS (if required) i 3 hug Pom ante pe © tmnlerag Sone 2 yf Speech : Clear / Slurred L- Oriented: Yes / No ry Speech : Clear / Slurred Level of Consciousness Consciotis / Semiconscious/ Unconscious Visual Impalment : Noné7 Extremity Strength : aril Wears Spectacles / Blind-L R|Unequal 4 . a “il . L“ Hearing Impairment: None |Pain: Yes / No Pupils : Eqtal / Unequal / Reactive / Sluggish Uses Aids / Deaf-L-R Location",
+          "source_document": "patient 2 (1).pdf",
+          "page": 16,
+          "evidence_text": "Assessment: 9 a r4 L Vital Signs are General Consent Signed: Yes / No 6 temp 4} [& |Pulse: jf pp /Min |Resp: 22 Db  /Min Height Complaints during admission and its duration Neurulugical Pain Scale Airway / Breathing Wheezing : Yes/No Circulation Skin & Mucous Membrane Gastrointestinal Genitourinary Blood Group SPO2 (if required) GRBS (if required) i 3 hug Pom ante pe © tmnlerag Sone 2 yf Speech : Clear / Slurred L- Oriented: Yes / No ry Speech : Clear / Slurred Level of Consciousness Consciotis ",
+          "confidence": "high",
+          "field": "principal_diagnosis",
+          "document_type": "unknown",
+          "justification": null,
+          "trust_score": 0.0
+        },
+        {
+          "id": "39fe21e73ca1",
+          "value": "AMORPHOUS URATES PRESENT. \"End of Report™ Pleane correlate laboratory resutts clinical. Contact laboratory for any clarfficatlon, All results are sample specific, c INVESTIGATION RESULT VALUE UNIT REFERENCE RANGE i BIOCHEMISTRY REPORT | SERUM CREATININE 0.85 mg/dL OF - 41.4 .. BLOOD SUGAR (RBS) 496.00 mg/dl 80 - 140 StRUM ELECTROLYTES i S.S0DI -_ ODIUM azz) mnol/L 136 - 150 -POTASSIUM(K+) 3,64 mnovL 35-5 S.CHLORIDE 64.90 mnol/L 90 - 108",
+          "source_document": "patient 2 (1).pdf",
+          "page": 27,
+          "evidence_text": "impression: AMORPHOUS URATES PRESENT. \"End of Report™ Pleane correlate laboratory resutts clinical. Contact laboratory for any clarfficatlon, All results are sample specific, c INVESTIGATION RESULT VALUE UNIT REFERENCE RANGE i BIOCHEMISTRY REPORT | SERUM CREATININE 0.85 mg/dL OF - 41.4 .. BLOOD SUGAR (RBS) 496.00 mg/dl 80 - 140 StRUM ELECTROLYTES i S.S0DI -_ ODIUM azz) mnol/L 136 - 150 -POTASSIUM(K+) 3,64 mnovL 35-5 S.CHLORIDE 64.90 mnol/L 90 - 108",
+          "confidence": "high",
+          "field": "principal_diagnosis",
+          "document_type": "lab_report",
+          "justification": null,
+          "trust_score": 0.0
+        }
+      ],
+      "severity": "medium",
+      "recommendation": "Do not resolve automatically. Escalate for clinician review."
+    }
+  ],
+  "escalations": [
+    {
+      "priority": "routine",
+      "reason": "Missing or unsupported field: admission_date",
+      "evidence": [],
+      "created_at": "2026-06-02T10:36:15.037601Z"
+    },
+    {
+      "priority": "routine",
+      "reason": "Missing or unsupported field: discharge_date",
+      "evidence": [],
+      "created_at": "2026-06-02T10:36:15.037601Z"
+    },
+    {
+      "priority": "routine",
+      "reason": "Missing or unsupported field: principal_diagnosis",
+      "evidence": [],
+      "created_at": "2026-06-02T10:36:15.037601Z"
+    },
+    {
+      "priority": "routine",
+      "reason": "Missing or unsupported field: hospital_course",
+      "evidence": [],
+      "created_at": "2026-06-02T10:36:15.037601Z"
+    },
+    {
+      "priority": "routine",
+      "reason": "Missing or unsupported field: allergies",
+      "evidence": [],
+      "created_at": "2026-06-02T10:36:15.037601Z"
+    },
+    {
+      "priority": "routine",
+      "reason": "Missing or unsupported field: discharge_medications",
+      "evidence": [],
+      "created_at": "2026-06-02T10:36:15.037601Z"
+    },
+    {
+      "priority": "routine",
+      "reason": "Missing or unsupported field: follow_up",
+      "evidence": [],
+      "created_at": "2026-06-02T10:36:15.037601Z"
+    },
+    {
+      "priority": "urgent",
+      "reason": "OCR skipped or failed for 10 page(s): 29, 31, 32, 33, 34, 36, 40, 41, 68, 71",
+      "evidence": [],
+      "created_at": "2026-06-02T10:36:15.037601Z"
+    },
+    {
+      "priority": "urgent",
+      "reason": "CONFLICT DETECTED in principal_diagnosis: 9 a r4 L Vital Signs are General Consent Signed: Yes / No 6 temp 4} [& |Pulse: jf pp /Min |Resp: 22 Db  /Min Height Complaints during admission and its duration Neurulugical Pain Scale Airway / Breathing Wheezing : Yes/No Circulation Skin & Mucous Membrane Gastrointestinal Genitourinary Blood Group SPO2 (if required) GRBS (if required) i 3 hug Pom ante pe © tmnlerag Sone 2 yf Speech : Clear / Slurred L- Oriented: Yes / No ry Speech : Clear / Slurred Level of Consciousness Consciotis / Semiconscious/ Unconscious Visual Impalment : Noné7 Extremity Strength : aril Wears Spectacles / Blind-L R|Unequal 4 . a “il . L“ Hearing Impairment: None |Pain: Yes / No Pupils : Eqtal / Unequal / Reactive / Sluggish Uses Aids / Deaf-L-R Location, AMORPHOUS URATES PRESENT. \"End of Report™ Pleane correlate laboratory resutts clinical. Contact laboratory for any clarfficatlon, All results are sample specific, c INVESTIGATION RESULT VALUE UNIT REFERENCE RANGE i BIOCHEMISTRY REPORT | SERUM CREATININE 0.85 mg/dL OF - 41.4 .. BLOOD SUGAR (RBS) 496.00 mg/dl 80 - 140 StRUM ELECTROLYTES i S.S0DI -_ ODIUM azz) mnol/L 136 - 150 -POTASSIUM(K+) 3,64 mnovL 35-5 S.CHLORIDE 64.90 mnol/L 90 - 108",
+      "evidence": [
+        {
+          "id": "4a80cfc67900",
+          "value": "9 a r4 L Vital Signs are General Consent Signed: Yes / No 6 temp 4} [& |Pulse: jf pp /Min |Resp: 22 Db  /Min Height Complaints during admission and its duration Neurulugical Pain Scale Airway / Breathing Wheezing : Yes/No Circulation Skin & Mucous Membrane Gastrointestinal Genitourinary Blood Group SPO2 (if required) GRBS (if required) i 3 hug Pom ante pe © tmnlerag Sone 2 yf Speech : Clear / Slurred L- Oriented: Yes / No ry Speech : Clear / Slurred Level of Consciousness Consciotis / Semiconscious/ Unconscious Visual Impalment : Noné7 Extremity Strength : aril Wears Spectacles / Blind-L R|Unequal 4 . a “il . L“ Hearing Impairment: None |Pain: Yes / No Pupils : Eqtal / Unequal / Reactive / Sluggish Uses Aids / Deaf-L-R Location",
+          "source_document": "patient 2 (1).pdf",
+          "page": 16,
+          "evidence_text": "Assessment: 9 a r4 L Vital Signs are General Consent Signed: Yes / No 6 temp 4} [& |Pulse: jf pp /Min |Resp: 22 Db  /Min Height Complaints during admission and its duration Neurulugical Pain Scale Airway / Breathing Wheezing : Yes/No Circulation Skin & Mucous Membrane Gastrointestinal Genitourinary Blood Group SPO2 (if required) GRBS (if required) i 3 hug Pom ante pe © tmnlerag Sone 2 yf Speech : Clear / Slurred L- Oriented: Yes / No ry Speech : Clear / Slurred Level of Consciousness Consciotis ",
+          "confidence": "high",
+          "field": "principal_diagnosis",
+          "document_type": "unknown",
+          "justification": null,
+          "trust_score": 0.0
+        },
+        {
+          "id": "39fe21e73ca1",
+          "value": "AMORPHOUS URATES PRESENT. \"End of Report™ Pleane correlate laboratory resutts clinical. Contact laboratory for any clarfficatlon, All results are sample specific, c INVESTIGATION RESULT VALUE UNIT REFERENCE RANGE i BIOCHEMISTRY REPORT | SERUM CREATININE 0.85 mg/dL OF - 41.4 .. BLOOD SUGAR (RBS) 496.00 mg/dl 80 - 140 StRUM ELECTROLYTES i S.S0DI -_ ODIUM azz) mnol/L 136 - 150 -POTASSIUM(K+) 3,64 mnovL 35-5 S.CHLORIDE 64.90 mnol/L 90 - 108",
+          "source_document": "patient 2 (1).pdf",
+          "page": 27,
+          "evidence_text": "impression: AMORPHOUS URATES PRESENT. \"End of Report™ Pleane correlate laboratory resutts clinical. Contact laboratory for any clarfficatlon, All results are sample specific, c INVESTIGATION RESULT VALUE UNIT REFERENCE RANGE i BIOCHEMISTRY REPORT | SERUM CREATININE 0.85 mg/dL OF - 41.4 .. BLOOD SUGAR (RBS) 496.00 mg/dl 80 - 140 StRUM ELECTROLYTES i S.S0DI -_ ODIUM azz) mnol/L 136 - 150 -POTASSIUM(K+) 3,64 mnovL 35-5 S.CHLORIDE 64.90 mnol/L 90 - 108",
+          "confidence": "high",
+          "field": "principal_diagnosis",
+          "document_type": "lab_report",
+          "justification": null,
+          "trust_score": 0.0
+        }
+      ],
+      "created_at": "2026-06-02T10:36:15.037601Z"
+    }
+  ]
+}

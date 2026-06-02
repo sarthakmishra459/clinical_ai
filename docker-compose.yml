@@ -1,0 +1,11 @@
+services:
+  clinical-ai:
+    build: .
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env
+    volumes:
+      - ./outputs:/workspace/outputs
+      - ./sample_data:/workspace/sample_data
+      - ./app/memory:/workspace/app/memory
